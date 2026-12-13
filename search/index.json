@@ -27035,97 +27035,6 @@
       "u": "zealot_sgtteh"
     },
     {
-      "n": "Bladewolf",
-      "s": "NLC",
-      "c": 1,
-      "p": 32,
-      "u": "bladewolf_nlc"
-    },
-    {
-      "n": "Elder Grimdancer",
-      "s": "NLC",
-      "c": 1,
-      "p": 32,
-      "u": "elder_grimdancer_nlc"
-    },
-    {
-      "n": "Failed Storm Conduit Werewolf",
-      "s": "NLC",
-      "c": 1,
-      "p": 32,
-      "u": "failed_storm_conduit_werewolf_nlc"
-    },
-    {
-      "n": "Fenrir",
-      "s": "NLC",
-      "c": 1,
-      "p": 32,
-      "u": "fenrir_nlc"
-    },
-    {
-      "n": "Flying Pig",
-      "s": "NLC",
-      "c": 1,
-      "p": 32,
-      "u": "flying_pig_nlc"
-    },
-    {
-      "n": "Frost Bladewolf",
-      "s": "NLC",
-      "c": 1,
-      "p": 32,
-      "u": "frost_bladewolf_nlc"
-    },
-    {
-      "n": "Gleaming Skullbearer",
-      "s": "NLC",
-      "c": 1,
-      "p": 32,
-      "u": "gleaming_skullbearer_nlc"
-    },
-    {
-      "n": "Grimdancer",
-      "s": "NLC",
-      "c": 1,
-      "p": 32,
-      "u": "grimdancer_nlc"
-    },
-    {
-      "n": "Jörmungandr",
-      "s": "NLC",
-      "c": 1,
-      "p": 32,
-      "u": "jörmungandr_nlc"
-    },
-    {
-      "n": "Skirja",
-      "s": "NLC",
-      "c": 1,
-      "p": 32,
-      "u": "skirja_nlc"
-    },
-    {
-      "n": "Storm Conduit Werewolf",
-      "s": "NLC",
-      "c": 1,
-      "p": 32,
-      "u": "storm_conduit_werewolf_nlc"
-    },
-    {
-      "n": "Teddy's Bear",
-      "s": "NLC",
-      "c": 1,
-      "p": 32,
-      "u": "teddy's_bear_nlc"
-    },
-    {
-      "n": "Umbral Skullbearer",
-      "s": "NLC",
-      "c": 1,
-      "p": 32,
-      "u": "umbral_skullbearer_nlc"
-    },
-    {
       "n": "Crocadog",
       "s": "DarkMatter24",
       "c": 1,
@@ -42626,62 +42535,6 @@
       "u": "épée_solaire_sgtteh"
     },
     {
-      "n": "Bulwark of the Earth",
-      "s": "NLC",
-      "c": 5,
-      "p": 30,
-      "u": "bulwark_of_the_earth_nlc"
-    },
-    {
-      "n": "Call to the Sky",
-      "s": "NLC",
-      "c": 5,
-      "p": 30,
-      "u": "call_to_the_sky_nlc"
-    },
-    {
-      "n": "Corrupted Crown of Thorns",
-      "s": "NLC",
-      "c": 5,
-      "p": 29,
-      "u": "corrupted_crown_of_thorns_nlc"
-    },
-    {
-      "n": "Crown of Thorns",
-      "s": "NLC",
-      "c": 5,
-      "p": 29,
-      "u": "crown_of_thorns_nlc"
-    },
-    {
-      "n": "Immovable Boots",
-      "s": "NLC",
-      "c": 5,
-      "p": 29,
-      "u": "immovable_boots_nlc"
-    },
-    {
-      "n": "Justice of the Gods",
-      "s": "NLC",
-      "c": 5,
-      "p": 30,
-      "u": "justice_of_the_gods_nlc"
-    },
-    {
-      "n": "Mjölnir",
-      "s": "NLC",
-      "c": 5,
-      "p": 29,
-      "u": "mjölnir_nlc"
-    },
-    {
-      "n": "Spark of the Ice Phoenix",
-      "s": "NLC",
-      "c": 5,
-      "p": 30,
-      "u": "spark_of_the_ice_phoenix_nlc"
-    },
-    {
       "n": "Additional Arms",
       "s": "DarkMatter24",
       "c": 5,
@@ -48775,7 +48628,6 @@
       "HumblewoodCampaignSetting": "data/bestiary/bestiary-HumblewoodCampaignSetting.json",
       "HumblewoodTales": "data/bestiary/bestiary-HumblewoodTales.json",
       "SGttEH": "data/bestiary/bestiary-SGttEH.json",
-      "NLC": "data/bestiary/bestiary-NLC.json",
       "DarkMatter24": "data/bestiary/bestiary-DarkMatter24.json",
       "ExploringEberron": "data/bestiary/bestiary-ExploringEberron.json",
       "ExploringEberron24": "data/bestiary/bestiary-ExploringEberron24.json",
@@ -48832,7 +48684,6 @@
       "HumblewoodCampaignSetting": "data/items/items-HumblewoodCampaignSetting.json",
       "HumblewoodTales": "data/items/items-HumblewoodTales.json",
       "SGttEH": "data/items/items-SGttEH.json",
-      "NLC": "data/items/items-NLC.json",
       "DarkMatter24": "data/items/items-DarkMatter24.json",
       "ExploringEberron": "data/items/items-ExploringEberron.json",
       "ExploringEberron24": "data/items/items-ExploringEberron24.json",
