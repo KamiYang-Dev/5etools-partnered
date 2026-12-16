@@ -15079,132 +15079,6 @@
       "u": "young_topaz_dragon_gdof"
     },
     {
-      "n": "Corpse Collector",
-      "s": "FMprev",
-      "c": 1,
-      "p": 17,
-      "u": "corpse_collector_fmprev"
-    },
-    {
-      "n": "Goblin Assassin",
-      "s": "FMprev",
-      "c": 1,
-      "p": 5,
-      "u": "goblin_assassin_fmprev"
-    },
-    {
-      "n": "Goblin Boss",
-      "s": "FMprev",
-      "c": 1,
-      "p": 6,
-      "u": "goblin_boss_fmprev"
-    },
-    {
-      "n": "Goblin Cursespitter",
-      "s": "FMprev",
-      "c": 1,
-      "p": 6,
-      "u": "goblin_cursespitter_fmprev"
-    },
-    {
-      "n": "Goblin Minion",
-      "s": "FMprev",
-      "c": 1,
-      "p": 7,
-      "u": "goblin_minion_fmprev"
-    },
-    {
-      "n": "Goblin Sneak",
-      "s": "FMprev",
-      "c": 1,
-      "p": 10,
-      "u": "goblin_sneak_fmprev"
-    },
-    {
-      "n": "Goblin Sniper",
-      "s": "FMprev",
-      "c": 1,
-      "p": 7,
-      "u": "goblin_sniper_fmprev"
-    },
-    {
-      "n": "Goblin Spinecleaver",
-      "s": "FMprev",
-      "c": 1,
-      "p": 8,
-      "u": "goblin_spinecleaver_fmprev"
-    },
-    {
-      "n": "Goblin Warrior",
-      "s": "FMprev",
-      "c": 1,
-      "p": 8,
-      "u": "goblin_warrior_fmprev"
-    },
-    {
-      "n": "Lightbender",
-      "s": "FMprev",
-      "c": 1,
-      "p": 11,
-      "u": "lightbender_fmprev"
-    },
-    {
-      "n": "Lightbender Companion",
-      "s": "FMprev",
-      "c": 1,
-      "p": 12,
-      "u": "lightbender_companion_fmprev"
-    },
-    {
-      "n": "Overmind",
-      "s": "FMprev",
-      "c": 1,
-      "p": 14,
-      "u": "overmind_fmprev"
-    },
-    {
-      "n": "Queen Bargnot",
-      "s": "FMprev",
-      "c": 1,
-      "p": 10,
-      "u": "queen_bargnot_fmprev"
-    },
-    {
-      "n": "Skitterling",
-      "s": "FMprev",
-      "c": 1,
-      "p": 8,
-      "u": "skitterling_fmprev"
-    },
-    {
-      "n": "Swarm of Skitterlings",
-      "s": "FMprev",
-      "c": 1,
-      "p": 9,
-      "u": "swarm_of_skitterlings_fmprev"
-    },
-    {
-      "n": "War Spider",
-      "s": "FMprev",
-      "c": 1,
-      "p": 9,
-      "u": "war_spider_fmprev"
-    },
-    {
-      "n": "Xorannox",
-      "s": "FMprev",
-      "c": 1,
-      "p": 15,
-      "u": "xorannox_fmprev"
-    },
-    {
-      "n": "Zombie Minion",
-      "s": "FMprev",
-      "c": 1,
-      "p": 25,
-      "u": "zombie_minion_fmprev"
-    },
-    {
       "n": "Dancing Lady",
       "s": "FMp1",
       "c": 1,
@@ -25339,6 +25213,475 @@
       "c": 1,
       "p": 191,
       "u": "zombie_troll_ghmg"
+    },
+    {
+      "n": "Ardwyn, Elder of Meadowfen",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 190,
+      "u": "ardwyn_elder_of_meadowfen_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Ashsnake",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 177,
+      "u": "ashsnake_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Aspect of Fire",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 179,
+      "u": "aspect_of_fire_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Benna Seridan",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 193,
+      "u": "benna_seridan_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Birdfolk Dockmaster",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 190,
+      "u": "birdfolk_dockmaster_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Birdfolk Farmer",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 190,
+      "u": "birdfolk_farmer_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Birdfolk Guard",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 191,
+      "u": "birdfolk_guard_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Birdfolk Militia",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 191,
+      "u": "birdfolk_militia_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Birdfolk Sailor",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 191,
+      "u": "birdfolk_sailor_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Birdfolk Skeleton",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 180,
+      "u": "birdfolk_skeleton_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Birdfolk Skirmisher",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 191,
+      "u": "birdfolk_skirmisher_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Bita, the Council Speaker",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 193,
+      "u": "bita_the_council_speaker_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Cara Stormsinger",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 191,
+      "u": "cara_stormsinger_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Caustic Slime",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 186,
+      "u": "caustic_slime_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Cervan Bandit General",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 193,
+      "u": "cervan_bandit_general_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Cervan Priest",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 193,
+      "u": "cervan_priest_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Cobblefright",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 180,
+      "u": "cobblefright_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Corvax Revayne",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 194,
+      "u": "corvax_revayne_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Corvum Assassin",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 194,
+      "u": "corvum_assassin_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Corvum Diviner",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 194,
+      "u": "corvum_diviner_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Corvum Necromancer",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 194,
+      "u": "corvum_necromancer_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Eliza Pennygleam",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 196,
+      "u": "eliza_pennygleam_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Emberbat",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 182,
+      "u": "emberbat_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Figory Figgins",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 196,
+      "u": "figory_figgins_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Forest Prowler",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 183,
+      "u": "forest_prowler_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Fray Merridan",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 207,
+      "u": "fray_merridan_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Gabe Windsworth",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 202,
+      "u": "gabe_windsworth_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Gallus Druid",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 196,
+      "u": "gallus_druid_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Gallus Monk",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 196,
+      "u": "gallus_monk_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Gallus Necromancer",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 198,
+      "u": "gallus_necromancer_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Glinda Nightseed",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 198,
+      "u": "glinda_nightseed_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Gregor Thornspur, Magistrate of Alderheart",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 198,
+      "u": "gregor_thornspur_magistrate_of_alderheart_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Havel of the Autumn Moon",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 207,
+      "u": "havel_of_the_autumn_moon_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Hedge Bard",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 198,
+      "u": "hedge_bard_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Hedge Witch",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 198,
+      "u": "hedge_witch_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Jell Platena",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 199,
+      "u": "jell_platena_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Jerbeen Swashbuckler",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 200,
+      "u": "jerbeen_swashbuckler_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Jerbeen Thief",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 200,
+      "u": "jerbeen_thief_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Kenna Brightspark",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 200,
+      "u": "kenna_brightspark_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Krall, the Scavenger King",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 202,
+      "u": "krall_the_scavenger_king_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Lesser Demon",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 184,
+      "u": "lesser_demon_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Luma Cleric of Ardea",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 201,
+      "u": "luma_cleric_of_ardea_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Luma Wizard",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 202,
+      "u": "luma_wizard_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Mapach Bandit",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 202,
+      "u": "mapach_bandit_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Mapach Brute",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 202,
+      "u": "mapach_brute_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Mapach Tinkerer",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 203,
+      "u": "mapach_tinkerer_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Mordane Swiftgale",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 203,
+      "u": "mordane_swiftgale_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Mountain Lion",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 184,
+      "u": "mountain_lion_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Oakheart",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 203,
+      "u": "oakheart_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Odwald Ebonhart",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 194,
+      "u": "odwald_ebonhart_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Raptor Explorer",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 203,
+      "u": "raptor_explorer_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Raptor Ranger",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 203,
+      "u": "raptor_ranger_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Rhys Birchwalker",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 203,
+      "u": "rhys_birchwalker_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Riffin, the Ash-Knight",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 204,
+      "u": "riffin_the_ash-knight_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Shifting Slime",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 187,
+      "u": "shifting_slime_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Shyla Denn",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 207,
+      "u": "shyla_denn_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Sticky Slime",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 188,
+      "u": "sticky_slime_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Strig Knight",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 204,
+      "u": "strig_knight_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Strig Tracker",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 206,
+      "u": "strig_tracker_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Susan of the Swamp",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 198,
+      "u": "susan_of_the_swamp_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Swarm of Emberbats",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 182,
+      "u": "swarm_of_emberbats_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Tevor of the Spring Path",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 207,
+      "u": "tevor_of_the_spring_path_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Vulpin Captain",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 207,
+      "u": "vulpin_captain_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Vulpin Noble",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 207,
+      "u": "vulpin_noble_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Vulpin Priest of Kren",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 207,
+      "u": "vulpin_priest_of_kren_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Wakewyrm",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 187,
+      "u": "wakewyrm_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Walden Krane, Magistrate of Winnowing Reach",
+      "s": "HumblewoodCampaignSetting",
+      "c": 1,
+      "p": 209,
+      "u": "walden_krane_magistrate_of_winnowing_reach_humblewoodcampaignsetting"
     },
     {
       "n": "Aida Reedmane",
@@ -38475,13 +38818,6 @@
       "u": "robe_of_iridescence_ccodex"
     },
     {
-      "n": "Mantle of the Lightbender",
-      "s": "FMprev",
-      "c": 5,
-      "p": 11,
-      "u": "mantle_of_the_lightbender_fmprev"
-    },
-    {
       "n": "Banner of Glory",
       "s": "FMp1",
       "c": 5,
@@ -41112,6 +41448,41 @@
       "c": 5,
       "p": 417,
       "u": "wand_of_silence_ghmg"
+    },
+    {
+      "n": "Borealus",
+      "s": "HumblewoodCampaignSetting",
+      "c": 5,
+      "p": 213,
+      "u": "borealus_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Feathered Helm",
+      "s": "HumblewoodCampaignSetting",
+      "c": 5,
+      "p": 213,
+      "u": "feathered_helm_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Necronomicon Ex Corvis",
+      "s": "HumblewoodCampaignSetting",
+      "c": 5,
+      "p": 213,
+      "u": "necronomicon_ex_corvis_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Nest Charm",
+      "s": "HumblewoodCampaignSetting",
+      "c": 5,
+      "p": 214,
+      "u": "nest_charm_humblewoodcampaignsetting"
+    },
+    {
+      "n": "Wing Crest Shield",
+      "s": "HumblewoodCampaignSetting",
+      "c": 5,
+      "p": 214,
+      "u": "wing_crest_shield_humblewoodcampaignsetting"
     },
     {
       "n": "Alluring Dye",
@@ -48257,7 +48628,6 @@
       "ToB3": "data/bestiary/bestiary-ToB3.json",
       "CCodex": "data/bestiary/bestiary-CCodex.json",
       "GDoF": "data/bestiary/bestiary-GDoF.json",
-      "FMprev": "data/bestiary/bestiary-FMprev.json",
       "FMp1": "data/bestiary/bestiary-FMp1.json",
       "FleeMortals": "data/bestiary/bestiary-FleeMortals.json",
       "SaF": "data/bestiary/bestiary-SaF.json",
@@ -48268,6 +48638,7 @@
       "GrimHollowCG24": "data/bestiary/bestiary-GrimHollowCG24.json",
       "GrimHollowLairsEtharis": "data/bestiary/bestiary-GrimHollowLairsEtharis.json",
       "GHMG": "data/bestiary/bestiary-GHMG.json",
+      "HumblewoodCampaignSetting": "data/bestiary/bestiary-HumblewoodCampaignSetting.json",
       "HumblewoodTales": "data/bestiary/bestiary-HumblewoodTales.json",
       "SGttEH": "data/bestiary/bestiary-SGttEH.json",
       "NLC": "data/bestiary/bestiary-NLC.json",
@@ -48313,7 +48684,6 @@
       "ToB2": "data/items/items-ToB2.json",
       "ToB3": "data/items/items-ToB3.json",
       "CCodex": "data/items/items-CCodex.json",
-      "FMprev": "data/items/items-FMprev.json",
       "FMp1": "data/items/items-FMp1.json",
       "FleeMortals": "data/items/items-FleeMortals.json",
       "SaF": "data/items/items-SaF.json",
@@ -48324,6 +48694,7 @@
       "GrimHollowCG24": "data/items/items-GrimHollowCG24.json",
       "GrimHollowLairsEtharis": "data/items/items-GrimHollowLairsEtharis.json",
       "GHMG": "data/items/items-GHMG.json",
+      "HumblewoodCampaignSetting": "data/items/items-HumblewoodCampaignSetting.json",
       "HumblewoodTales": "data/items/items-HumblewoodTales.json",
       "SGttEH": "data/items/items-SGttEH.json",
       "NLC": "data/items/items-NLC.json",
