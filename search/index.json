@@ -1,356 +1,6 @@
 {
   "x": [
     {
-      "n": "Adranach",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 224,
-      "u": "adranach_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Ashari Firetamer",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 226,
-      "u": "ashari_firetamer_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Ashari Skydancer",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 227,
-      "u": "ashari_skydancer_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Ashari Stoneguard",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 229,
-      "u": "ashari_stoneguard_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Ashari Waverider",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 230,
-      "u": "ashari_waverider_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Black King",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 92,
-      "u": "black_king_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Blighted Sapling",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 172,
-      "u": "blighted_sapling_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Centaur Skeleton",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 256,
-      "u": "centaur_skeleton_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Champion of Ravens",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 275,
-      "u": "champion_of_ravens_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Cinderslag Elemental",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 231,
-      "u": "cinderslag_elemental_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Clasp Cutthroat",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 232,
-      "u": "clasp_cutthroat_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Clasp Enforcer",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 233,
-      "u": "clasp_enforcer_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Cobalt Golem",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 240,
-      "u": "cobalt_golem_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Cold Snap Spirit",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 234,
-      "u": "cold_snap_spirit_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Cyclops Stormcaller",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 235,
-      "u": "cyclops_stormcaller_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Demonfeed Spider",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 237,
-      "u": "demonfeed_spider_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Demonfeed Spiderling",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 237,
-      "u": "demonfeed_spiderling_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Diseased Grick",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 122,
-      "u": "diseased_grick_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Doty X",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 272,
-      "u": "doty_x_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Drynna Hydra",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 66,
-      "u": "drynna_hydra_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Ember Roc",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 238,
-      "u": "ember_roc_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Flaming Skeleton",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 256,
-      "u": "flaming_skeleton_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Forge Guardian",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 241,
-      "u": "forge_guardian_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Goat-Knight Steed",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 246,
-      "u": "goat-knight_steed_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Grog Strongjaw",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 261,
-      "u": "grog_strongjaw_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Jourrael, the Caedogeist",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 245,
-      "u": "jourrael_the_caedogeist_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Keyleth, Voice of the Tempest",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 263,
-      "u": "keyleth_voice_of_the_tempest_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Kraghammer Goat-Knight",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 246,
-      "u": "kraghammer_goat-knight_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Mage Hunter Golem",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 242,
-      "u": "mage_hunter_golem_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Magma Landshark",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 247,
-      "u": "magma_landshark_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Master Adranach",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 245,
-      "u": "master_adranach_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Percival de Rolo",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 266,
-      "u": "percival_de_rolo_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Pike Trickfoot",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 269,
-      "u": "pike_trickfoot_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Plainscow",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 248,
-      "u": "plainscow_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Platinum Golem",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 243,
-      "u": "platinum_golem_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Ravager Slaughter Lord",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 250,
-      "u": "ravager_slaughter_lord_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Ravager Stabby-Stabber",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 250,
-      "u": "ravager_stabby-stabber_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Remnant Chosen",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 251,
-      "u": "remnant_chosen_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Remnant Cultist",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 252,
-      "u": "remnant_cultist_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Rivermaw Brawler",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 254,
-      "u": "rivermaw_brawler_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Rivermaw Stormborn",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 254,
-      "u": "rivermaw_stormborn_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Sagacitous Erusaire",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 122,
-      "u": "sagacitous_erusaire_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Scanlan Shorthalt",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 271,
-      "u": "scanlan_shorthalt_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Taryon Darrington",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 273,
-      "u": "taryon_darrington_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Trinket",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 266,
-      "u": "trinket_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Vex'ahlia",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 267,
-      "u": "vex'ahlia_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Vos'skyriss Serpentfolk",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 258,
-      "u": "vos'skyriss_serpentfolk_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Vos'skyriss Serpentfolk Ghost",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 258,
-      "u": "vos'skyriss_serpentfolk_ghost_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Wraithroot Tree",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 259,
-      "u": "wraithroot_tree_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Young Magma Landshark",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 1,
-      "p": 248,
-      "u": "young_magma_landshark_taldoreicampaignsettingreborn"
-    },
-    {
       "n": "Ashari Firetamer",
       "s": "TalDorei",
       "c": 1,
@@ -17732,6 +17382,755 @@
       "u": "zombie_fleemortals"
     },
     {
+      "n": "Acolyte of Darkness",
+      "s": "SaF",
+      "c": 1,
+      "p": 76,
+      "u": "acolyte_of_darkness_saf"
+    },
+    {
+      "n": "Acolyte of the Way",
+      "s": "SaF",
+      "c": 1,
+      "p": 76,
+      "u": "acolyte_of_the_way_saf"
+    },
+    {
+      "n": "Adult Amethyst Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 220,
+      "u": "adult_amethyst_dragon_saf"
+    },
+    {
+      "n": "Adult Emerald Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 200,
+      "u": "adult_emerald_dragon_saf"
+    },
+    {
+      "n": "Adult Ruby Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 204,
+      "u": "adult_ruby_dragon_saf"
+    },
+    {
+      "n": "Adult Sapphire Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 214,
+      "u": "adult_sapphire_dragon_saf"
+    },
+    {
+      "n": "Adult Topaz Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 218,
+      "u": "adult_topaz_dragon_saf"
+    },
+    {
+      "n": "Alicorn",
+      "s": "SaF",
+      "c": 1,
+      "p": 55,
+      "u": "alicorn_saf"
+    },
+    {
+      "n": "Alienist",
+      "s": "SaF",
+      "c": 1,
+      "p": 80,
+      "u": "alienist_saf"
+    },
+    {
+      "n": "Amethyst Wyrmling",
+      "s": "SaF",
+      "c": 1,
+      "p": 223,
+      "u": "amethyst_wyrmling_saf"
+    },
+    {
+      "n": "Ancient Amethyst Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 221,
+      "u": "ancient_amethyst_dragon_saf"
+    },
+    {
+      "n": "Ancient Emerald Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 199,
+      "u": "ancient_emerald_dragon_saf"
+    },
+    {
+      "n": "Ancient Ruby Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 203,
+      "u": "ancient_ruby_dragon_saf"
+    },
+    {
+      "n": "Ancient Sapphire Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 213,
+      "u": "ancient_sapphire_dragon_saf"
+    },
+    {
+      "n": "Ancient Topaz Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 217,
+      "u": "ancient_topaz_dragon_saf"
+    },
+    {
+      "n": "Ash Marshal",
+      "s": "SaF",
+      "c": 1,
+      "p": 183,
+      "u": "ash_marshal_saf"
+    },
+    {
+      "n": "Authority",
+      "s": "SaF",
+      "c": 1,
+      "p": 157,
+      "u": "authority_saf"
+    },
+    {
+      "n": "Baron Malgas",
+      "s": "SaF",
+      "c": 1,
+      "p": 167,
+      "u": "baron_malgas_saf"
+    },
+    {
+      "n": "Battle Priest",
+      "s": "SaF",
+      "c": 1,
+      "p": 74,
+      "u": "battle_priest_saf"
+    },
+    {
+      "n": "Beast Lord",
+      "s": "SaF",
+      "c": 1,
+      "p": 78,
+      "u": "beast_lord_saf"
+    },
+    {
+      "n": "Bonebreaker Dorokor",
+      "s": "SaF",
+      "c": 1,
+      "p": 143,
+      "u": "bonebreaker_dorokor_saf"
+    },
+    {
+      "n": "Cavalier",
+      "s": "SaF",
+      "c": 1,
+      "p": 77,
+      "u": "cavalier_saf"
+    },
+    {
+      "n": "Change",
+      "s": "SaF",
+      "c": 1,
+      "p": 229,
+      "u": "change_saf"
+    },
+    {
+      "n": "Chaos Mage",
+      "s": "SaF",
+      "c": 1,
+      "p": 79,
+      "u": "chaos_mage_saf"
+    },
+    {
+      "n": "Conjurer",
+      "s": "SaF",
+      "c": 1,
+      "p": 80,
+      "u": "conjurer_saf"
+    },
+    {
+      "n": "Curate",
+      "s": "SaF",
+      "c": 1,
+      "p": 73,
+      "u": "curate_saf"
+    },
+    {
+      "n": "Cutpurse",
+      "s": "SaF",
+      "c": 1,
+      "p": 79,
+      "u": "cutpurse_saf"
+    },
+    {
+      "n": "Death",
+      "s": "SaF",
+      "c": 1,
+      "p": 228,
+      "u": "death_saf"
+    },
+    {
+      "n": "Diabolist",
+      "s": "SaF",
+      "c": 1,
+      "p": 80,
+      "u": "diabolist_saf"
+    },
+    {
+      "n": "Dominion",
+      "s": "SaF",
+      "c": 1,
+      "p": 161,
+      "u": "dominion_saf"
+    },
+    {
+      "n": "Elemental Acolyte",
+      "s": "SaF",
+      "c": 1,
+      "p": 76,
+      "u": "elemental_acolyte_saf"
+    },
+    {
+      "n": "Emerald Wyrmling",
+      "s": "SaF",
+      "c": 1,
+      "p": 201,
+      "u": "emerald_wyrmling_saf"
+    },
+    {
+      "n": "Enchanter",
+      "s": "SaF",
+      "c": 1,
+      "p": 80,
+      "u": "enchanter_saf"
+    },
+    {
+      "n": "Evoker",
+      "s": "SaF",
+      "c": 1,
+      "p": 80,
+      "u": "evoker_saf"
+    },
+    {
+      "n": "Exarch",
+      "s": "SaF",
+      "c": 1,
+      "p": 80,
+      "u": "exarch_saf"
+    },
+    {
+      "n": "Executioner",
+      "s": "SaF",
+      "c": 1,
+      "p": 78,
+      "u": "executioner_saf"
+    },
+    {
+      "n": "Exorcist",
+      "s": "SaF",
+      "c": 1,
+      "p": 73,
+      "u": "exorcist_saf"
+    },
+    {
+      "n": "Faldric the Archer",
+      "s": "SaF",
+      "c": 1,
+      "p": 145,
+      "u": "faldric_the_archer_saf"
+    },
+    {
+      "n": "Fate",
+      "s": "SaF",
+      "c": 1,
+      "p": 230,
+      "u": "fate_saf"
+    },
+    {
+      "n": "Fire Mote",
+      "s": "SaF",
+      "c": 1,
+      "p": 186,
+      "u": "fire_mote_saf"
+    },
+    {
+      "n": "Guild Adept",
+      "s": "SaF",
+      "c": 1,
+      "p": 78,
+      "u": "guild_adept_saf"
+    },
+    {
+      "n": "Healer",
+      "s": "SaF",
+      "c": 1,
+      "p": 73,
+      "u": "healer_saf"
+    },
+    {
+      "n": "High Templar of Dust",
+      "s": "SaF",
+      "c": 1,
+      "p": 192,
+      "u": "high_templar_of_dust_saf"
+    },
+    {
+      "n": "Illusionist",
+      "s": "SaF",
+      "c": 1,
+      "p": 81,
+      "u": "illusionist_saf"
+    },
+    {
+      "n": "Justicar",
+      "s": "SaF",
+      "c": 1,
+      "p": 77,
+      "u": "justicar_saf"
+    },
+    {
+      "n": "Knight of Air",
+      "s": "SaF",
+      "c": 1,
+      "p": 190,
+      "u": "knight_of_air_saf"
+    },
+    {
+      "n": "Knight of the Green Order",
+      "s": "SaF",
+      "c": 1,
+      "p": 77,
+      "u": "knight_of_the_green_order_saf"
+    },
+    {
+      "n": "Knight-Sorcerer",
+      "s": "SaF",
+      "c": 1,
+      "p": 75,
+      "u": "knight-sorcerer_saf"
+    },
+    {
+      "n": "Korsoth Vastikan",
+      "s": "SaF",
+      "c": 1,
+      "p": 168,
+      "u": "korsoth_vastikan_saf"
+    },
+    {
+      "n": "Lady Czorgan",
+      "s": "SaF",
+      "c": 1,
+      "p": 258,
+      "u": "lady_czorgan_saf"
+    },
+    {
+      "n": "Lesser Balor",
+      "s": "SaF",
+      "c": 1,
+      "p": 153,
+      "u": "lesser_balor_saf"
+    },
+    {
+      "n": "Lesser Erinyes",
+      "s": "SaF",
+      "c": 1,
+      "p": 153,
+      "u": "lesser_erinyes_saf"
+    },
+    {
+      "n": "Lesser Marilith",
+      "s": "SaF",
+      "c": 1,
+      "p": 151,
+      "u": "lesser_marilith_saf"
+    },
+    {
+      "n": "Lord Rall",
+      "s": "SaF",
+      "c": 1,
+      "p": 171,
+      "u": "lord_rall_saf"
+    },
+    {
+      "n": "Loremaster",
+      "s": "SaF",
+      "c": 1,
+      "p": 73,
+      "u": "loremaster_saf"
+    },
+    {
+      "n": "Machine Lieutenant",
+      "s": "SaF",
+      "c": 1,
+      "p": 252,
+      "u": "machine_lieutenant_saf"
+    },
+    {
+      "n": "Maladar Dictum",
+      "s": "SaF",
+      "c": 1,
+      "p": 175,
+      "u": "maladar_dictum_saf"
+    },
+    {
+      "n": "Mantis Knight",
+      "s": "SaF",
+      "c": 1,
+      "p": 176,
+      "u": "mantis_knight_saf"
+    },
+    {
+      "n": "Monarchon",
+      "s": "SaF",
+      "c": 1,
+      "p": 179,
+      "u": "monarchon_saf"
+    },
+    {
+      "n": "Mystic",
+      "s": "SaF",
+      "c": 1,
+      "p": 74,
+      "u": "mystic_saf"
+    },
+    {
+      "n": "Nature",
+      "s": "SaF",
+      "c": 1,
+      "p": 232,
+      "u": "nature_saf"
+    },
+    {
+      "n": "Necromancer",
+      "s": "SaF",
+      "c": 1,
+      "p": 81,
+      "u": "necromancer_saf"
+    },
+    {
+      "n": "Oleander Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 182,
+      "u": "oleander_dragon_saf"
+    },
+    {
+      "n": "Orchid Count",
+      "s": "SaF",
+      "c": 1,
+      "p": 180,
+      "u": "orchid_count_saf"
+    },
+    {
+      "n": "Oregg Steeltwister",
+      "s": "SaF",
+      "c": 1,
+      "p": 142,
+      "u": "oregg_steeltwister_saf"
+    },
+    {
+      "n": "Pillar of Water",
+      "s": "SaF",
+      "c": 1,
+      "p": 189,
+      "u": "pillar_of_water_saf"
+    },
+    {
+      "n": "Pinna",
+      "s": "SaF",
+      "c": 1,
+      "p": 145,
+      "u": "pinna_saf"
+    },
+    {
+      "n": "Princip",
+      "s": "SaF",
+      "c": 1,
+      "p": 155,
+      "u": "princip_saf"
+    },
+    {
+      "n": "Reaver",
+      "s": "SaF",
+      "c": 1,
+      "p": 72,
+      "u": "reaver_saf"
+    },
+    {
+      "n": "Ruby Wyrmling",
+      "s": "SaF",
+      "c": 1,
+      "p": 205,
+      "u": "ruby_wyrmling_saf"
+    },
+    {
+      "n": "Sapphire Wyrmling",
+      "s": "SaF",
+      "c": 1,
+      "p": 215,
+      "u": "sapphire_wyrmling_saf"
+    },
+    {
+      "n": "Seer",
+      "s": "SaF",
+      "c": 1,
+      "p": 81,
+      "u": "seer_saf"
+    },
+    {
+      "n": "Seraph",
+      "s": "SaF",
+      "c": 1,
+      "p": 165,
+      "u": "seraph_saf"
+    },
+    {
+      "n": "Shadow Priest",
+      "s": "SaF",
+      "c": 1,
+      "p": 74,
+      "u": "shadow_priest_saf"
+    },
+    {
+      "n": "Shaper",
+      "s": "SaF",
+      "c": 1,
+      "p": 81,
+      "u": "shaper_saf"
+    },
+    {
+      "n": "Sidereal Vizier",
+      "s": "SaF",
+      "c": 1,
+      "p": 184,
+      "u": "sidereal_vizier_saf"
+    },
+    {
+      "n": "Sir Pelliton",
+      "s": "SaF",
+      "c": 1,
+      "p": 144,
+      "u": "sir_pelliton_saf"
+    },
+    {
+      "n": "Skinwalker",
+      "s": "SaF",
+      "c": 1,
+      "p": 75,
+      "u": "skinwalker_saf"
+    },
+    {
+      "n": "Source of Earth",
+      "s": "SaF",
+      "c": 1,
+      "p": 187,
+      "u": "source_of_earth_saf"
+    },
+    {
+      "n": "Space",
+      "s": "SaF",
+      "c": 1,
+      "p": 227,
+      "u": "space_saf"
+    },
+    {
+      "n": "Spirit Warden",
+      "s": "SaF",
+      "c": 1,
+      "p": 72,
+      "u": "spirit_warden_saf"
+    },
+    {
+      "n": "Storm Magistrate",
+      "s": "SaF",
+      "c": 1,
+      "p": 191,
+      "u": "storm_magistrate_saf"
+    },
+    {
+      "n": "Stormspeaker",
+      "s": "SaF",
+      "c": 1,
+      "p": 74,
+      "u": "stormspeaker_saf"
+    },
+    {
+      "n": "Swordmaster",
+      "s": "SaF",
+      "c": 1,
+      "p": 75,
+      "u": "swordmaster_saf"
+    },
+    {
+      "n": "Thaumaturgist",
+      "s": "SaF",
+      "c": 1,
+      "p": 79,
+      "u": "thaumaturgist_saf"
+    },
+    {
+      "n": "The Phoenix",
+      "s": "SaF",
+      "c": 1,
+      "p": 248,
+      "u": "the_phoenix_saf"
+    },
+    {
+      "n": "The Queen of Bones",
+      "s": "SaF",
+      "c": 1,
+      "p": 169,
+      "u": "the_queen_of_bones_saf"
+    },
+    {
+      "n": "Theurgist",
+      "s": "SaF",
+      "c": 1,
+      "p": 81,
+      "u": "theurgist_saf"
+    },
+    {
+      "n": "Throne",
+      "s": "SaF",
+      "c": 1,
+      "p": 163,
+      "u": "throne_saf"
+    },
+    {
+      "n": "Time",
+      "s": "SaF",
+      "c": 1,
+      "p": 231,
+      "u": "time_saf"
+    },
+    {
+      "n": "Topaz Wyrmling",
+      "s": "SaF",
+      "c": 1,
+      "p": 219,
+      "u": "topaz_wyrmling_saf"
+    },
+    {
+      "n": "Tracker",
+      "s": "SaF",
+      "c": 1,
+      "p": 78,
+      "u": "tracker_saf"
+    },
+    {
+      "n": "Troubadour-warrior",
+      "s": "SaF",
+      "c": 1,
+      "p": 73,
+      "u": "troubadour-warrior_saf"
+    },
+    {
+      "n": "Uursovk",
+      "s": "SaF",
+      "c": 1,
+      "p": 172,
+      "u": "uursovk_saf"
+    },
+    {
+      "n": "Virtue",
+      "s": "SaF",
+      "c": 1,
+      "p": 159,
+      "u": "virtue_saf"
+    },
+    {
+      "n": "Warden",
+      "s": "SaF",
+      "c": 1,
+      "p": 74,
+      "u": "warden_saf"
+    },
+    {
+      "n": "Warlord",
+      "s": "SaF",
+      "c": 1,
+      "p": 76,
+      "u": "warlord_saf"
+    },
+    {
+      "n": "White Tusk Bloodrager",
+      "s": "SaF",
+      "c": 1,
+      "p": 139,
+      "u": "white_tusk_bloodrager_saf"
+    },
+    {
+      "n": "White Tusk Juggernaut",
+      "s": "SaF",
+      "c": 1,
+      "p": 138,
+      "u": "white_tusk_juggernaut_saf"
+    },
+    {
+      "n": "White Tusk Orc",
+      "s": "SaF",
+      "c": 1,
+      "p": 137,
+      "u": "white_tusk_orc_saf"
+    },
+    {
+      "n": "White Tusk Shaman",
+      "s": "SaF",
+      "c": 1,
+      "p": 141,
+      "u": "white_tusk_shaman_saf"
+    },
+    {
+      "n": "White Tusk Warspeaker",
+      "s": "SaF",
+      "c": 1,
+      "p": 140,
+      "u": "white_tusk_warspeaker_saf"
+    },
+    {
+      "n": "Young Amethyst Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 223,
+      "u": "young_amethyst_dragon_saf"
+    },
+    {
+      "n": "Young Emerald Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 201,
+      "u": "young_emerald_dragon_saf"
+    },
+    {
+      "n": "Young Ruby Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 205,
+      "u": "young_ruby_dragon_saf"
+    },
+    {
+      "n": "Young Sapphire Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 215,
+      "u": "young_sapphire_dragon_saf"
+    },
+    {
+      "n": "Young Topaz Dragon",
+      "s": "SaF",
+      "c": 1,
+      "p": 219,
+      "u": "young_topaz_dragon_saf"
+    },
+    {
       "n": "Abyssal Hyena",
       "s": "WhereEvilLives",
       "c": 1,
@@ -27392,6 +27791,90 @@
       "u": "valaara_exploringeberron24"
     },
     {
+      "n": "Avassh",
+      "s": "ChroniclesOfEberron",
+      "c": 1,
+      "p": 176,
+      "u": "avassh_chroniclesofeberron"
+    },
+    {
+      "n": "Dawn Specter",
+      "s": "ChroniclesOfEberron",
+      "c": 1,
+      "p": 149,
+      "u": "dawn_specter_chroniclesofeberron"
+    },
+    {
+      "n": "Gath",
+      "s": "ChroniclesOfEberron",
+      "c": 1,
+      "p": 154,
+      "u": "gath_chroniclesofeberron"
+    },
+    {
+      "n": "Haeldar Krakensbane",
+      "s": "ChroniclesOfEberron",
+      "c": 1,
+      "p": 158,
+      "u": "haeldar_krakensbane_chroniclesofeberron"
+    },
+    {
+      "n": "Handmaiden of Sorrow",
+      "s": "ChroniclesOfEberron",
+      "c": 1,
+      "p": 149,
+      "u": "handmaiden_of_sorrow_chroniclesofeberron"
+    },
+    {
+      "n": "Kuo-toa Dreamseer",
+      "s": "ChroniclesOfEberron",
+      "c": 1,
+      "p": 111,
+      "u": "kuo-toa_dreamseer_chroniclesofeberron"
+    },
+    {
+      "n": "Kuo-toa Godshaper",
+      "s": "ChroniclesOfEberron",
+      "c": 1,
+      "p": 111,
+      "u": "kuo-toa_godshaper_chroniclesofeberron"
+    },
+    {
+      "n": "Lord Varonaen",
+      "s": "ChroniclesOfEberron",
+      "c": 1,
+      "p": 0,
+      "u": "lord_varonaen_chroniclesofeberron"
+    },
+    {
+      "n": "Lorghalan Cannonball",
+      "s": "ChroniclesOfEberron",
+      "c": 1,
+      "p": 56,
+      "u": "lorghalan_cannonball_chroniclesofeberron"
+    },
+    {
+      "n": "Mordain the Fleshweaver",
+      "s": "ChroniclesOfEberron",
+      "c": 1,
+      "p": 169,
+      "u": "mordain_the_fleshweaver_chroniclesofeberron"
+    },
+    {
+      "n": "Oathbound Seeker",
+      "s": "ChroniclesOfEberron",
+      "c": 1,
+      "p": 152,
+      "u": "oathbound_seeker_chroniclesofeberron"
+    },
+    {
+      "n": "Var-Tolai Priest",
+      "s": "ChroniclesOfEberron",
+      "c": 1,
+      "p": 117,
+      "u": "var-tolai_priest_chroniclesofeberron"
+    },
+    {
       "n": "Adelard Took",
       "s": "TLotRR",
       "c": 1,
@@ -32824,1077 +33307,6 @@
       "u": "zombie_raven_fef"
     },
     {
-      "n": "Abolisher of Sorrow",
-      "s": "PB5E",
-      "c": 1,
-      "p": 5,
-      "u": "abolisher_of_sorrow_pb5e"
-    },
-    {
-      "n": "Accumulator",
-      "s": "PB5E",
-      "c": 1,
-      "p": 6,
-      "u": "accumulator_pb5e"
-    },
-    {
-      "n": "Adult Portal Dragon",
-      "s": "PB5E",
-      "c": 1,
-      "p": 106,
-      "u": "adult_portal_dragon_pb5e"
-    },
-    {
-      "n": "Agonizer",
-      "s": "PB5E",
-      "c": 1,
-      "p": 7,
-      "u": "agonizer_pb5e"
-    },
-    {
-      "n": "Alterwrath",
-      "s": "PB5E",
-      "c": 1,
-      "p": 8,
-      "u": "alterwrath_pb5e"
-    },
-    {
-      "n": "Anokapsik",
-      "s": "PB5E",
-      "c": 1,
-      "p": 11,
-      "u": "anokapsik_pb5e"
-    },
-    {
-      "n": "Avernus Observer",
-      "s": "PB5E",
-      "c": 1,
-      "p": 29,
-      "u": "avernus_observer_pb5e"
-    },
-    {
-      "n": "Avessor",
-      "s": "PB5E",
-      "c": 1,
-      "p": 12,
-      "u": "avessor_pb5e"
-    },
-    {
-      "n": "Blister Rat",
-      "s": "PB5E",
-      "c": 1,
-      "p": 13,
-      "u": "blister_rat_pb5e"
-    },
-    {
-      "n": "Blood Hellion",
-      "s": "PB5E",
-      "c": 1,
-      "p": 30,
-      "u": "blood_hellion_pb5e"
-    },
-    {
-      "n": "Breath Thief",
-      "s": "PB5E",
-      "c": 1,
-      "p": 14,
-      "u": "breath_thief_pb5e"
-    },
-    {
-      "n": "Burrulk",
-      "s": "PB5E",
-      "c": 1,
-      "p": 15,
-      "u": "burrulk_pb5e"
-    },
-    {
-      "n": "Carcerian Ranger",
-      "s": "PB5E",
-      "c": 1,
-      "p": 16,
-      "u": "carcerian_ranger_pb5e"
-    },
-    {
-      "n": "Carcinisating Vilomah",
-      "s": "PB5E",
-      "c": 1,
-      "p": 17,
-      "u": "carcinisating_vilomah_pb5e"
-    },
-    {
-      "n": "Cerulean Vanura",
-      "s": "PB5E",
-      "c": 1,
-      "p": 143,
-      "u": "cerulean_vanura_pb5e"
-    },
-    {
-      "n": "Champion of Summer",
-      "s": "PB5E",
-      "c": 1,
-      "p": 17,
-      "u": "champion_of_summer_pb5e"
-    },
-    {
-      "n": "Coal Nix",
-      "s": "PB5E",
-      "c": 1,
-      "p": 19,
-      "u": "coal_nix_pb5e"
-    },
-    {
-      "n": "Convergent Killer",
-      "s": "PB5E",
-      "c": 1,
-      "p": 20,
-      "u": "convergent_killer_pb5e"
-    },
-    {
-      "n": "Crooked Roach",
-      "s": "PB5E",
-      "c": 1,
-      "p": 21,
-      "u": "crooked_roach_pb5e"
-    },
-    {
-      "n": "Cryptic Moth",
-      "s": "PB5E",
-      "c": 1,
-      "p": 22,
-      "u": "cryptic_moth_pb5e"
-    },
-    {
-      "n": "Cumulopine",
-      "s": "PB5E",
-      "c": 1,
-      "p": 23,
-      "u": "cumulopine_pb5e"
-    },
-    {
-      "n": "Curse of the Crypt",
-      "s": "PB5E",
-      "c": 1,
-      "p": 24,
-      "u": "curse_of_the_crypt_pb5e"
-    },
-    {
-      "n": "Delurazon",
-      "s": "PB5E",
-      "c": 1,
-      "p": 25,
-      "u": "delurazon_pb5e"
-    },
-    {
-      "n": "Devouloth",
-      "s": "PB5E",
-      "c": 1,
-      "p": 32,
-      "u": "devouloth_pb5e"
-    },
-    {
-      "n": "Dissolute Angel",
-      "s": "PB5E",
-      "c": 1,
-      "p": 9,
-      "u": "dissolute_angel_pb5e"
-    },
-    {
-      "n": "Distransit",
-      "s": "PB5E",
-      "c": 1,
-      "p": 33,
-      "u": "distransit_pb5e"
-    },
-    {
-      "n": "Divergent Skull",
-      "s": "PB5E",
-      "c": 1,
-      "p": 34,
-      "u": "divergent_skull_pb5e"
-    },
-    {
-      "n": "Doom of Retribution",
-      "s": "PB5E",
-      "c": 1,
-      "p": 35,
-      "u": "doom_of_retribution_pb5e"
-    },
-    {
-      "n": "Dwimmershrike",
-      "s": "PB5E",
-      "c": 1,
-      "p": 36,
-      "u": "dwimmershrike_pb5e"
-    },
-    {
-      "n": "Ebon Tullith",
-      "s": "PB5E",
-      "c": 1,
-      "p": 37,
-      "u": "ebon_tullith_pb5e"
-    },
-    {
-      "n": "Echo of Divinity",
-      "s": "PB5E",
-      "c": 1,
-      "p": 38,
-      "u": "echo_of_divinity_pb5e"
-    },
-    {
-      "n": "Eilfgar",
-      "s": "PB5E",
-      "c": 1,
-      "p": 39,
-      "u": "eilfgar_pb5e"
-    },
-    {
-      "n": "Elar",
-      "s": "PB5E",
-      "c": 1,
-      "p": 40,
-      "u": "elar_pb5e"
-    },
-    {
-      "n": "Etherclaw",
-      "s": "PB5E",
-      "c": 1,
-      "p": 43,
-      "u": "etherclaw_pb5e"
-    },
-    {
-      "n": "Eusker",
-      "s": "PB5E",
-      "c": 1,
-      "p": 44,
-      "u": "eusker_pb5e"
-    },
-    {
-      "n": "Evaclast",
-      "s": "PB5E",
-      "c": 1,
-      "p": 45,
-      "u": "evaclast_pb5e"
-    },
-    {
-      "n": "Feralflower",
-      "s": "PB5E",
-      "c": 1,
-      "p": 50,
-      "u": "feralflower_pb5e"
-    },
-    {
-      "n": "Festering Amnic",
-      "s": "PB5E",
-      "c": 1,
-      "p": 51,
-      "u": "festering_amnic_pb5e"
-    },
-    {
-      "n": "Fettered Gremlin",
-      "s": "PB5E",
-      "c": 1,
-      "p": 52,
-      "u": "fettered_gremlin_pb5e"
-    },
-    {
-      "n": "Flayed Messenger",
-      "s": "PB5E",
-      "c": 1,
-      "p": 53,
-      "u": "flayed_messenger_pb5e"
-    },
-    {
-      "n": "Flayer of Teeth",
-      "s": "PB5E",
-      "c": 1,
-      "p": 54,
-      "u": "flayer_of_teeth_pb5e"
-    },
-    {
-      "n": "Flux Elemental",
-      "s": "PB5E",
-      "c": 1,
-      "p": 41,
-      "u": "flux_elemental_pb5e"
-    },
-    {
-      "n": "Galvanic Scar",
-      "s": "PB5E",
-      "c": 1,
-      "p": 55,
-      "u": "galvanic_scar_pb5e"
-    },
-    {
-      "n": "Ganrejith",
-      "s": "PB5E",
-      "c": 1,
-      "p": 56,
-      "u": "ganrejith_pb5e"
-    },
-    {
-      "n": "Ghath",
-      "s": "PB5E",
-      "c": 1,
-      "p": 46,
-      "u": "ghath_pb5e"
-    },
-    {
-      "n": "Ghoul Beetle Swarm",
-      "s": "PB5E",
-      "c": 1,
-      "p": 57,
-      "u": "ghoul_beetle_swarm_pb5e"
-    },
-    {
-      "n": "Glacier Imp",
-      "s": "PB5E",
-      "c": 1,
-      "p": 58,
-      "u": "glacier_imp_pb5e"
-    },
-    {
-      "n": "Glimmer Moth",
-      "s": "PB5E",
-      "c": 1,
-      "p": 59,
-      "u": "glimmer_moth_pb5e"
-    },
-    {
-      "n": "Gloom Strider",
-      "s": "PB5E",
-      "c": 1,
-      "p": 60,
-      "u": "gloom_strider_pb5e"
-    },
-    {
-      "n": "Gologoth",
-      "s": "PB5E",
-      "c": 1,
-      "p": 47,
-      "u": "gologoth_pb5e"
-    },
-    {
-      "n": "Grethk",
-      "s": "PB5E",
-      "c": 1,
-      "p": 61,
-      "u": "grethk_pb5e"
-    },
-    {
-      "n": "Hag Exile",
-      "s": "PB5E",
-      "c": 1,
-      "p": 62,
-      "u": "hag_exile_pb5e"
-    },
-    {
-      "n": "Harrow Trooper",
-      "s": "PB5E",
-      "c": 1,
-      "p": 63,
-      "u": "harrow_trooper_pb5e"
-    },
-    {
-      "n": "Head of Hades",
-      "s": "PB5E",
-      "c": 1,
-      "p": 64,
-      "u": "head_of_hades_pb5e"
-    },
-    {
-      "n": "Headstone Golem",
-      "s": "PB5E",
-      "c": 1,
-      "p": 66,
-      "u": "headstone_golem_pb5e"
-    },
-    {
-      "n": "Hoard Giant",
-      "s": "PB5E",
-      "c": 1,
-      "p": 66,
-      "u": "hoard_giant_pb5e"
-    },
-    {
-      "n": "Howling Saw",
-      "s": "PB5E",
-      "c": 1,
-      "p": 67,
-      "u": "howling_saw_pb5e"
-    },
-    {
-      "n": "Hunakak",
-      "s": "PB5E",
-      "c": 1,
-      "p": 68,
-      "u": "hunakak_pb5e"
-    },
-    {
-      "n": "Immaculate Justiciar",
-      "s": "PB5E",
-      "c": 1,
-      "p": 69,
-      "u": "immaculate_justiciar_pb5e"
-    },
-    {
-      "n": "Inexorable",
-      "s": "PB5E",
-      "c": 1,
-      "p": 26,
-      "u": "inexorable_pb5e"
-    },
-    {
-      "n": "Inferal Pyre",
-      "s": "PB5E",
-      "c": 1,
-      "p": 70,
-      "u": "inferal_pyre_pb5e"
-    },
-    {
-      "n": "Invex Avatar",
-      "s": "PB5E",
-      "c": 1,
-      "p": 71,
-      "u": "invex_avatar_pb5e"
-    },
-    {
-      "n": "Iridescent Crake",
-      "s": "PB5E",
-      "c": 1,
-      "p": 72,
-      "u": "iridescent_crake_pb5e"
-    },
-    {
-      "n": "Iron Locust",
-      "s": "PB5E",
-      "c": 1,
-      "p": 73,
-      "u": "iron_locust_pb5e"
-    },
-    {
-      "n": "Iron Magus",
-      "s": "PB5E",
-      "c": 1,
-      "p": 74,
-      "u": "iron_magus_pb5e"
-    },
-    {
-      "n": "Izamaz",
-      "s": "PB5E",
-      "c": 1,
-      "p": 27,
-      "u": "izamaz_pb5e"
-    },
-    {
-      "n": "Joyful Trine",
-      "s": "PB5E",
-      "c": 1,
-      "p": 75,
-      "u": "joyful_trine_pb5e"
-    },
-    {
-      "n": "Khasasia",
-      "s": "PB5E",
-      "c": 1,
-      "p": 76,
-      "u": "khasasia_pb5e"
-    },
-    {
-      "n": "Knargalian",
-      "s": "PB5E",
-      "c": 1,
-      "p": 77,
-      "u": "knargalian_pb5e"
-    },
-    {
-      "n": "Krumveret",
-      "s": "PB5E",
-      "c": 1,
-      "p": 78,
-      "u": "krumveret_pb5e"
-    },
-    {
-      "n": "Labyrinth Stalker",
-      "s": "PB5E",
-      "c": 1,
-      "p": 79,
-      "u": "labyrinth_stalker_pb5e"
-    },
-    {
-      "n": "Lahairon Mind Thief",
-      "s": "PB5E",
-      "c": 1,
-      "p": 80,
-      "u": "lahairon_mind_thief_pb5e"
-    },
-    {
-      "n": "Lava Husk",
-      "s": "PB5E",
-      "c": 1,
-      "p": 81,
-      "u": "lava_husk_pb5e"
-    },
-    {
-      "n": "Lord of Dogs",
-      "s": "PB5E",
-      "c": 1,
-      "p": 82,
-      "u": "lord_of_dogs_pb5e"
-    },
-    {
-      "n": "Luck Lamprey",
-      "s": "PB5E",
-      "c": 1,
-      "p": 83,
-      "u": "luck_lamprey_pb5e"
-    },
-    {
-      "n": "Maroon Vanura",
-      "s": "PB5E",
-      "c": 1,
-      "p": 144,
-      "u": "maroon_vanura_pb5e"
-    },
-    {
-      "n": "Masked Skein",
-      "s": "PB5E",
-      "c": 1,
-      "p": 84,
-      "u": "masked_skein_pb5e"
-    },
-    {
-      "n": "Mileusian Bloom",
-      "s": "PB5E",
-      "c": 1,
-      "p": 85,
-      "u": "mileusian_bloom_pb5e"
-    },
-    {
-      "n": "Minauran Dealer",
-      "s": "PB5E",
-      "c": 1,
-      "p": 86,
-      "u": "minauran_dealer_pb5e"
-    },
-    {
-      "n": "Mind Mold Wraith",
-      "s": "PB5E",
-      "c": 1,
-      "p": 88,
-      "u": "mind_mold_wraith_pb5e"
-    },
-    {
-      "n": "Modron Deadfall",
-      "s": "PB5E",
-      "c": 1,
-      "p": 90,
-      "u": "modron_deadfall_pb5e"
-    },
-    {
-      "n": "Moietan",
-      "s": "PB5E",
-      "c": 1,
-      "p": 90,
-      "u": "moietan_pb5e"
-    },
-    {
-      "n": "Moonstrider",
-      "s": "PB5E",
-      "c": 1,
-      "p": 91,
-      "u": "moonstrider_pb5e"
-    },
-    {
-      "n": "Morpheusian",
-      "s": "PB5E",
-      "c": 1,
-      "p": 92,
-      "u": "morpheusian_pb5e"
-    },
-    {
-      "n": "Myrmic Colossus",
-      "s": "PB5E",
-      "c": 1,
-      "p": 93,
-      "u": "myrmic_colossus_pb5e"
-    },
-    {
-      "n": "Nambu Bounty Hunter",
-      "s": "PB5E",
-      "c": 1,
-      "p": 94,
-      "u": "nambu_bounty_hunter_pb5e"
-    },
-    {
-      "n": "Necrostolon",
-      "s": "PB5E",
-      "c": 1,
-      "p": 95,
-      "u": "necrostolon_pb5e"
-    },
-    {
-      "n": "Neonate",
-      "s": "PB5E",
-      "c": 1,
-      "p": 96,
-      "u": "neonate_pb5e"
-    },
-    {
-      "n": "Nettle Blight",
-      "s": "PB5E",
-      "c": 1,
-      "p": 97,
-      "u": "nettle_blight_pb5e"
-    },
-    {
-      "n": "Nexus Foreteller",
-      "s": "PB5E",
-      "c": 1,
-      "p": 98,
-      "u": "nexus_foreteller_pb5e"
-    },
-    {
-      "n": "Nilim Shambler",
-      "s": "PB5E",
-      "c": 1,
-      "p": 99,
-      "u": "nilim_shambler_pb5e"
-    },
-    {
-      "n": "Obsidian Stalker",
-      "s": "PB5E",
-      "c": 1,
-      "p": 100,
-      "u": "obsidian_stalker_pb5e"
-    },
-    {
-      "n": "Ochre Vanura",
-      "s": "PB5E",
-      "c": 1,
-      "p": 145,
-      "u": "ochre_vanura_pb5e"
-    },
-    {
-      "n": "Orglin",
-      "s": "PB5E",
-      "c": 1,
-      "p": 48,
-      "u": "orglin_pb5e"
-    },
-    {
-      "n": "Ossuary Blob",
-      "s": "PB5E",
-      "c": 1,
-      "p": 101,
-      "u": "ossuary_blob_pb5e"
-    },
-    {
-      "n": "Ovisan Hunter",
-      "s": "PB5E",
-      "c": 1,
-      "p": 102,
-      "u": "ovisan_hunter_pb5e"
-    },
-    {
-      "n": "Pauvak",
-      "s": "PB5E",
-      "c": 1,
-      "p": 103,
-      "u": "pauvak_pb5e"
-    },
-    {
-      "n": "Peripleth",
-      "s": "PB5E",
-      "c": 1,
-      "p": 104,
-      "u": "peripleth_pb5e"
-    },
-    {
-      "n": "Planar Mite",
-      "s": "PB5E",
-      "c": 1,
-      "p": 105,
-      "u": "planar_mite_pb5e"
-    },
-    {
-      "n": "Portal Wight",
-      "s": "PB5E",
-      "c": 1,
-      "p": 107,
-      "u": "portal_wight_pb5e"
-    },
-    {
-      "n": "Primogenitor",
-      "s": "PB5E",
-      "c": 1,
-      "p": 108,
-      "u": "primogenitor_pb5e"
-    },
-    {
-      "n": "Prince of Dust",
-      "s": "PB5E",
-      "c": 1,
-      "p": 109,
-      "u": "prince_of_dust_pb5e"
-    },
-    {
-      "n": "Psionic Mold",
-      "s": "PB5E",
-      "c": 1,
-      "p": 87,
-      "u": "psionic_mold_pb5e"
-    },
-    {
-      "n": "Psychic Leech Swarm",
-      "s": "PB5E",
-      "c": 1,
-      "p": 110,
-      "u": "psychic_leech_swarm_pb5e"
-    },
-    {
-      "n": "Psychic War Veteran",
-      "s": "PB5E",
-      "c": 1,
-      "p": 111,
-      "u": "psychic_war_veteran_pb5e"
-    },
-    {
-      "n": "Puddle Weird",
-      "s": "PB5E",
-      "c": 1,
-      "p": 112,
-      "u": "puddle_weird_pb5e"
-    },
-    {
-      "n": "Pyske",
-      "s": "PB5E",
-      "c": 1,
-      "p": 113,
-      "u": "pyske_pb5e"
-    },
-    {
-      "n": "Qoreth-shemkur",
-      "s": "PB5E",
-      "c": 1,
-      "p": 114,
-      "u": "qoreth-shemkur_pb5e"
-    },
-    {
-      "n": "Ramiahn Outcast",
-      "s": "PB5E",
-      "c": 1,
-      "p": 115,
-      "u": "ramiahn_outcast_pb5e"
-    },
-    {
-      "n": "Reflection Hound",
-      "s": "PB5E",
-      "c": 1,
-      "p": 116,
-      "u": "reflection_hound_pb5e"
-    },
-    {
-      "n": "Refuse Revenant",
-      "s": "PB5E",
-      "c": 1,
-      "p": 117,
-      "u": "refuse_revenant_pb5e"
-    },
-    {
-      "n": "Residual",
-      "s": "PB5E",
-      "c": 1,
-      "p": 118,
-      "u": "residual_pb5e"
-    },
-    {
-      "n": "Reymcubus",
-      "s": "PB5E",
-      "c": 1,
-      "p": 119,
-      "u": "reymcubus_pb5e"
-    },
-    {
-      "n": "Roggidj",
-      "s": "PB5E",
-      "c": 1,
-      "p": 28,
-      "u": "roggidj_pb5e"
-    },
-    {
-      "n": "Roheen Conquerer",
-      "s": "PB5E",
-      "c": 1,
-      "p": 120,
-      "u": "roheen_conquerer_pb5e"
-    },
-    {
-      "n": "Rust Hog",
-      "s": "PB5E",
-      "c": 1,
-      "p": 121,
-      "u": "rust_hog_pb5e"
-    },
-    {
-      "n": "Sand Elemental",
-      "s": "PB5E",
-      "c": 1,
-      "p": 42,
-      "u": "sand_elemental_pb5e"
-    },
-    {
-      "n": "Sangrelith Decapitae",
-      "s": "PB5E",
-      "c": 1,
-      "p": 122,
-      "u": "sangrelith_decapitae_pb5e"
-    },
-    {
-      "n": "Shape of Water",
-      "s": "PB5E",
-      "c": 1,
-      "p": 123,
-      "u": "shape_of_water_pb5e"
-    },
-    {
-      "n": "Shechnyku",
-      "s": "PB5E",
-      "c": 1,
-      "p": 124,
-      "u": "shechnyku_pb5e"
-    },
-    {
-      "n": "Shoe Thief",
-      "s": "PB5E",
-      "c": 1,
-      "p": 125,
-      "u": "shoe_thief_pb5e"
-    },
-    {
-      "n": "Shrouded Soldier",
-      "s": "PB5E",
-      "c": 1,
-      "p": 126,
-      "u": "shrouded_soldier_pb5e"
-    },
-    {
-      "n": "Smothering Tulum",
-      "s": "PB5E",
-      "c": 1,
-      "p": 127,
-      "u": "smothering_tulum_pb5e"
-    },
-    {
-      "n": "Solfatar",
-      "s": "PB5E",
-      "c": 1,
-      "p": 128,
-      "u": "solfatar_pb5e"
-    },
-    {
-      "n": "Sorgonian",
-      "s": "PB5E",
-      "c": 1,
-      "p": 129,
-      "u": "sorgonian_pb5e"
-    },
-    {
-      "n": "Spell Incarnate",
-      "s": "PB5E",
-      "c": 1,
-      "p": 130,
-      "u": "spell_incarnate_pb5e"
-    },
-    {
-      "n": "Stormwing",
-      "s": "PB5E",
-      "c": 1,
-      "p": 131,
-      "u": "stormwing_pb5e"
-    },
-    {
-      "n": "Stygian Sleepfish",
-      "s": "PB5E",
-      "c": 1,
-      "p": 132,
-      "u": "stygian_sleepfish_pb5e"
-    },
-    {
-      "n": "Styx Jack",
-      "s": "PB5E",
-      "c": 1,
-      "p": 133,
-      "u": "styx_jack_pb5e"
-    },
-    {
-      "n": "Surk",
-      "s": "PB5E",
-      "c": 1,
-      "p": 134,
-      "u": "surk_pb5e"
-    },
-    {
-      "n": "Taker of Bones",
-      "s": "PB5E",
-      "c": 1,
-      "p": 31,
-      "u": "taker_of_bones_pb5e"
-    },
-    {
-      "n": "Thanatops",
-      "s": "PB5E",
-      "c": 1,
-      "p": 135,
-      "u": "thanatops_pb5e"
-    },
-    {
-      "n": "Thorn Dancer",
-      "s": "PB5E",
-      "c": 1,
-      "p": 136,
-      "u": "thorn_dancer_pb5e"
-    },
-    {
-      "n": "Trapdoor Lurker",
-      "s": "PB5E",
-      "c": 1,
-      "p": 138,
-      "u": "trapdoor_lurker_pb5e"
-    },
-    {
-      "n": "Traveler Guide",
-      "s": "PB5E",
-      "c": 1,
-      "p": 139,
-      "u": "traveler_guide_pb5e"
-    },
-    {
-      "n": "Trinivar",
-      "s": "PB5E",
-      "c": 1,
-      "p": 140,
-      "u": "trinivar_pb5e"
-    },
-    {
-      "n": "Umbral Slime",
-      "s": "PB5E",
-      "c": 1,
-      "p": 141,
-      "u": "umbral_slime_pb5e"
-    },
-    {
-      "n": "Verdigris Vanura",
-      "s": "PB5E",
-      "c": 1,
-      "p": 146,
-      "u": "verdigris_vanura_pb5e"
-    },
-    {
-      "n": "Vesied",
-      "s": "PB5E",
-      "c": 1,
-      "p": 147,
-      "u": "vesied_pb5e"
-    },
-    {
-      "n": "Vociferous Skew",
-      "s": "PB5E",
-      "c": 1,
-      "p": 148,
-      "u": "vociferous_skew_pb5e"
-    },
-    {
-      "n": "Vorothid",
-      "s": "PB5E",
-      "c": 1,
-      "p": 49,
-      "u": "vorothid_pb5e"
-    },
-    {
-      "n": "Wanderfervor Gadbill",
-      "s": "PB5E",
-      "c": 1,
-      "p": 149,
-      "u": "wanderfervor_gadbill_pb5e"
-    },
-    {
-      "n": "War Angel",
-      "s": "PB5E",
-      "c": 1,
-      "p": 10,
-      "u": "war_angel_pb5e"
-    },
-    {
-      "n": "Warden of the Lost",
-      "s": "PB5E",
-      "c": 1,
-      "p": 150,
-      "u": "warden_of_the_lost_pb5e"
-    },
-    {
-      "n": "Werebasilisk",
-      "s": "PB5E",
-      "c": 1,
-      "p": 151,
-      "u": "werebasilisk_pb5e"
-    },
-    {
-      "n": "Winter",
-      "s": "PB5E",
-      "c": 1,
-      "p": 137,
-      "u": "winter_pb5e"
-    },
-    {
-      "n": "Winter Herald",
-      "s": "PB5E",
-      "c": 1,
-      "p": 152,
-      "u": "winter_herald_pb5e"
-    },
-    {
-      "n": "Worm Queen",
-      "s": "PB5E",
-      "c": 1,
-      "p": 153,
-      "u": "worm_queen_pb5e"
-    },
-    {
-      "n": "Xenophage Defender",
-      "s": "PB5E",
-      "c": 1,
-      "p": 154,
-      "u": "xenophage_defender_pb5e"
-    },
-    {
-      "n": "Xenophage Watcher",
-      "s": "PB5E",
-      "c": 1,
-      "p": 154,
-      "u": "xenophage_watcher_pb5e"
-    },
-    {
-      "n": "Yox",
-      "s": "PB5E",
-      "c": 1,
-      "p": 155,
-      "u": "yox_pb5e"
-    },
-    {
-      "n": "Ysgard Nemesis",
-      "s": "PB5E",
-      "c": 1,
-      "p": 155,
-      "u": "ysgard_nemesis_pb5e"
-    },
-    {
-      "n": "Zeitgebar Witness",
-      "s": "PB5E",
-      "c": 1,
-      "p": 157,
-      "u": "zeitgebar_witness_pb5e"
-    },
-    {
       "n": "Abandoned dream",
       "s": "BookofFiends",
       "c": 1,
@@ -35127,6 +34539,1280 @@
       "u": "zovarik_bookoffiends"
     },
     {
+      "n": "Acid Shambler",
+      "s": "SLCC",
+      "c": 1,
+      "p": 4,
+      "u": "acid_shambler_slcc"
+    },
+    {
+      "n": "Aetherai",
+      "s": "SLCC",
+      "c": 1,
+      "p": 5,
+      "u": "aetherai_slcc"
+    },
+    {
+      "n": "Alley Reaper",
+      "s": "SLCC",
+      "c": 1,
+      "p": 6,
+      "u": "alley_reaper_slcc"
+    },
+    {
+      "n": "Amalthean Goat",
+      "s": "SLCC",
+      "c": 1,
+      "p": 7,
+      "u": "amalthean_goat_slcc"
+    },
+    {
+      "n": "Arcane Devourer",
+      "s": "SLCC",
+      "c": 1,
+      "p": 8,
+      "u": "arcane_devourer_slcc"
+    },
+    {
+      "n": "Asaatth Blade",
+      "s": "SLCC",
+      "c": 1,
+      "p": 10,
+      "u": "asaatth_blade_slcc"
+    },
+    {
+      "n": "Asaatth Maleficent",
+      "s": "SLCC",
+      "c": 1,
+      "p": 9,
+      "u": "asaatth_maleficent_slcc"
+    },
+    {
+      "n": "Asaatth Witchblade",
+      "s": "SLCC",
+      "c": 1,
+      "p": 10,
+      "u": "asaatth_witchblade_slcc"
+    },
+    {
+      "n": "Ashcloud",
+      "s": "SLCC",
+      "c": 1,
+      "p": 11,
+      "u": "ashcloud_slcc"
+    },
+    {
+      "n": "Asuran Lockwatcher",
+      "s": "SLCC",
+      "c": 1,
+      "p": 12,
+      "u": "asuran_lockwatcher_slcc"
+    },
+    {
+      "n": "Bat Devil (Piterin)",
+      "s": "SLCC",
+      "c": 1,
+      "p": 13,
+      "u": "bat_devil_(piterin)_slcc"
+    },
+    {
+      "n": "Berserker Wasp",
+      "s": "SLCC",
+      "c": 1,
+      "p": 14,
+      "u": "berserker_wasp_slcc"
+    },
+    {
+      "n": "Bitter Tree",
+      "s": "SLCC",
+      "c": 1,
+      "p": 15,
+      "u": "bitter_tree_slcc"
+    },
+    {
+      "n": "Blade Beast",
+      "s": "SLCC",
+      "c": 1,
+      "p": 16,
+      "u": "blade_beast_slcc"
+    },
+    {
+      "n": "Blade Demon",
+      "s": "SLCC",
+      "c": 1,
+      "p": 47,
+      "u": "blade_demon_slcc"
+    },
+    {
+      "n": "Blade Hood",
+      "s": "SLCC",
+      "c": 1,
+      "p": 17,
+      "u": "blade_hood_slcc"
+    },
+    {
+      "n": "Blight Wolf",
+      "s": "SLCC",
+      "c": 1,
+      "p": 18,
+      "u": "blight_wolf_slcc"
+    },
+    {
+      "n": "Blood Maiden",
+      "s": "SLCC",
+      "c": 1,
+      "p": 19,
+      "u": "blood_maiden_slcc"
+    },
+    {
+      "n": "Blood Moth",
+      "s": "SLCC",
+      "c": 1,
+      "p": 20,
+      "u": "blood_moth_slcc"
+    },
+    {
+      "n": "Blood Reaper",
+      "s": "SLCC",
+      "c": 1,
+      "p": 21,
+      "u": "blood_reaper_slcc"
+    },
+    {
+      "n": "Blood Sea Jellyfish",
+      "s": "SLCC",
+      "c": 1,
+      "p": 22,
+      "u": "blood_sea_jellyfish_slcc"
+    },
+    {
+      "n": "Blood Sea Mutant Octopus",
+      "s": "SLCC",
+      "c": 1,
+      "p": 24,
+      "u": "blood_sea_mutant_octopus_slcc"
+    },
+    {
+      "n": "Blood Sea Mutant Reef Shark",
+      "s": "SLCC",
+      "c": 1,
+      "p": 24,
+      "u": "blood_sea_mutant_reef_shark_slcc"
+    },
+    {
+      "n": "Blood Zombie",
+      "s": "SLCC",
+      "c": 1,
+      "p": 25,
+      "u": "blood_zombie_slcc"
+    },
+    {
+      "n": "Bloodman",
+      "s": "SLCC",
+      "c": 1,
+      "p": 26,
+      "u": "bloodman_slcc"
+    },
+    {
+      "n": "Bloodmare",
+      "s": "SLCC",
+      "c": 1,
+      "p": 27,
+      "u": "bloodmare_slcc"
+    },
+    {
+      "n": "Bone Lord",
+      "s": "SLCC",
+      "c": 1,
+      "p": 28,
+      "u": "bone_lord_slcc"
+    },
+    {
+      "n": "Burned Ones",
+      "s": "SLCC",
+      "c": 1,
+      "p": 29,
+      "u": "burned_ones_slcc"
+    },
+    {
+      "n": "Carnival Krewe, Bayou Seer",
+      "s": "SLCC",
+      "c": 1,
+      "p": 30,
+      "u": "carnival_krewe_bayou_seer_slcc"
+    },
+    {
+      "n": "Carnival Krewe, Bone Bosun",
+      "s": "SLCC",
+      "c": 1,
+      "p": 31,
+      "u": "carnival_krewe_bone_bosun_slcc"
+    },
+    {
+      "n": "Carnival Krewe, Heron Priest",
+      "s": "SLCC",
+      "c": 1,
+      "p": 32,
+      "u": "carnival_krewe_heron_priest_slcc"
+    },
+    {
+      "n": "Carnival Krewe, Shark-folk",
+      "s": "SLCC",
+      "c": 1,
+      "p": 35,
+      "u": "carnival_krewe_shark-folk_slcc"
+    },
+    {
+      "n": "Carrion Hound",
+      "s": "SLCC",
+      "c": 1,
+      "p": 36,
+      "u": "carrion_hound_slcc"
+    },
+    {
+      "n": "Cave Shrike",
+      "s": "SLCC",
+      "c": 1,
+      "p": 37,
+      "u": "cave_shrike_slcc"
+    },
+    {
+      "n": "Celestian",
+      "s": "SLCC",
+      "c": 1,
+      "p": 83,
+      "u": "celestian_slcc"
+    },
+    {
+      "n": "Chardun-Slain",
+      "s": "SLCC",
+      "c": 1,
+      "p": 38,
+      "u": "chardun-slain_slcc"
+    },
+    {
+      "n": "Charfiend",
+      "s": "SLCC",
+      "c": 1,
+      "p": 39,
+      "u": "charfiend_slcc"
+    },
+    {
+      "n": "Cloudsting",
+      "s": "SLCC",
+      "c": 1,
+      "p": 40,
+      "u": "cloudsting_slcc"
+    },
+    {
+      "n": "Coal Goblin",
+      "s": "SLCC",
+      "c": 1,
+      "p": 41,
+      "u": "coal_goblin_slcc"
+    },
+    {
+      "n": "Coreanic Steed",
+      "s": "SLCC",
+      "c": 1,
+      "p": 42,
+      "u": "coreanic_steed_slcc"
+    },
+    {
+      "n": "Corpse Whisperer",
+      "s": "SLCC",
+      "c": 1,
+      "p": 43,
+      "u": "corpse_whisperer_slcc"
+    },
+    {
+      "n": "Crown Naga",
+      "s": "SLCC",
+      "c": 1,
+      "p": 134,
+      "u": "crown_naga_slcc"
+    },
+    {
+      "n": "Dark Womb",
+      "s": "SLCC",
+      "c": 1,
+      "p": 46,
+      "u": "dark_womb_slcc"
+    },
+    {
+      "n": "Deryth",
+      "s": "SLCC",
+      "c": 1,
+      "p": 48,
+      "u": "deryth_slcc"
+    },
+    {
+      "n": "Desert Stalker",
+      "s": "SLCC",
+      "c": 1,
+      "p": 50,
+      "u": "desert_stalker_slcc"
+    },
+    {
+      "n": "Despair",
+      "s": "SLCC",
+      "c": 1,
+      "p": 51,
+      "u": "despair_slcc"
+    },
+    {
+      "n": "Diseased Slitherin",
+      "s": "SLCC",
+      "c": 1,
+      "p": 165,
+      "u": "diseased_slitherin_slcc"
+    },
+    {
+      "n": "Disjoined Deryth",
+      "s": "SLCC",
+      "c": 1,
+      "p": 49,
+      "u": "disjoined_deryth_slcc"
+    },
+    {
+      "n": "Dread",
+      "s": "SLCC",
+      "c": 1,
+      "p": 63,
+      "u": "dread_slcc"
+    },
+    {
+      "n": "Dread Raven",
+      "s": "SLCC",
+      "c": 1,
+      "p": 64,
+      "u": "dread_raven_slcc"
+    },
+    {
+      "n": "Dream Shadow",
+      "s": "SLCC",
+      "c": 1,
+      "p": 65,
+      "u": "dream_shadow_slcc"
+    },
+    {
+      "n": "Dreamwrack",
+      "s": "SLCC",
+      "c": 1,
+      "p": 66,
+      "u": "dreamwrack_slcc"
+    },
+    {
+      "n": "Dreamwraith",
+      "s": "SLCC",
+      "c": 1,
+      "p": 67,
+      "u": "dreamwraith_slcc"
+    },
+    {
+      "n": "Dunefish Swarm",
+      "s": "SLCC",
+      "c": 1,
+      "p": 68,
+      "u": "dunefish_swarm_slcc"
+    },
+    {
+      "n": "Dunewalker Slitherin",
+      "s": "SLCC",
+      "c": 1,
+      "p": 165,
+      "u": "dunewalker_slitherin_slcc"
+    },
+    {
+      "n": "Dwarf Hound",
+      "s": "SLCC",
+      "c": 1,
+      "p": 69,
+      "u": "dwarf_hound_slcc"
+    },
+    {
+      "n": "Emperor Stag",
+      "s": "SLCC",
+      "c": 1,
+      "p": 70,
+      "u": "emperor_stag_slcc"
+    },
+    {
+      "n": "Faithless Knight",
+      "s": "SLCC",
+      "c": 1,
+      "p": 185,
+      "u": "faithless_knight_slcc"
+    },
+    {
+      "n": "False Lover",
+      "s": "SLCC",
+      "c": 1,
+      "p": 186,
+      "u": "false_lover_slcc"
+    },
+    {
+      "n": "Fatling (Fulthis Maruk)",
+      "s": "SLCC",
+      "c": 1,
+      "p": 72,
+      "u": "fatling_(fulthis_maruk)_slcc"
+    },
+    {
+      "n": "Feral",
+      "s": "SLCC",
+      "c": 1,
+      "p": 73,
+      "u": "feral_slcc"
+    },
+    {
+      "n": "Firewrack Dragon",
+      "s": "SLCC",
+      "c": 1,
+      "p": 56,
+      "u": "firewrack_dragon_slcc"
+    },
+    {
+      "n": "Flailing Dreadnaught",
+      "s": "SLCC",
+      "c": 1,
+      "p": 74,
+      "u": "flailing_dreadnaught_slcc"
+    },
+    {
+      "n": "Flay Beast",
+      "s": "SLCC",
+      "c": 1,
+      "p": 75,
+      "u": "flay_beast_slcc"
+    },
+    {
+      "n": "Flayed Giant",
+      "s": "SLCC",
+      "c": 1,
+      "p": 84,
+      "u": "flayed_giant_slcc"
+    },
+    {
+      "n": "Flesh Corruptor",
+      "s": "SLCC",
+      "c": 1,
+      "p": 76,
+      "u": "flesh_corruptor_slcc"
+    },
+    {
+      "n": "Flesh Crawler",
+      "s": "SLCC",
+      "c": 1,
+      "p": 78,
+      "u": "flesh_crawler_slcc"
+    },
+    {
+      "n": "Foamer Slitherin",
+      "s": "SLCC",
+      "c": 1,
+      "p": 166,
+      "u": "foamer_slitherin_slcc"
+    },
+    {
+      "n": "Forge Wight",
+      "s": "SLCC",
+      "c": 1,
+      "p": 79,
+      "u": "forge_wight_slcc"
+    },
+    {
+      "n": "Forsaken Priest",
+      "s": "SLCC",
+      "c": 1,
+      "p": 187,
+      "u": "forsaken_priest_slcc"
+    },
+    {
+      "n": "Gallows Golem",
+      "s": "SLCC",
+      "c": 1,
+      "p": 90,
+      "u": "gallows_golem_slcc"
+    },
+    {
+      "n": "Garabrud the Obsidian Hound",
+      "s": "SLCC",
+      "c": 1,
+      "p": 80,
+      "u": "garabrud_the_obsidian_hound_slcc"
+    },
+    {
+      "n": "Gauntling",
+      "s": "SLCC",
+      "c": 1,
+      "p": 81,
+      "u": "gauntling_slcc"
+    },
+    {
+      "n": "Gluttonous Troll",
+      "s": "SLCC",
+      "c": 1,
+      "p": 181,
+      "u": "gluttonous_troll_slcc"
+    },
+    {
+      "n": "Gray Lancer",
+      "s": "SLCC",
+      "c": 1,
+      "p": 94,
+      "u": "gray_lancer_slcc"
+    },
+    {
+      "n": "Great Harrier",
+      "s": "SLCC",
+      "c": 1,
+      "p": 95,
+      "u": "great_harrier_slcc"
+    },
+    {
+      "n": "Hamadryad",
+      "s": "SLCC",
+      "c": 1,
+      "p": 101,
+      "u": "hamadryad_slcc"
+    },
+    {
+      "n": "Heartclutch Devil",
+      "s": "SLCC",
+      "c": 1,
+      "p": 52,
+      "u": "heartclutch_devil_slcc"
+    },
+    {
+      "n": "Hellfire Bloodshark",
+      "s": "SLCC",
+      "c": 1,
+      "p": 102,
+      "u": "hellfire_bloodshark_slcc"
+    },
+    {
+      "n": "Hielaa, Hag of the Dar al Annot",
+      "s": "SLCC",
+      "c": 1,
+      "p": 97,
+      "u": "hielaa_hag_of_the_dar_al_annot_slcc"
+    },
+    {
+      "n": "High Gorgon",
+      "s": "SLCC",
+      "c": 1,
+      "p": 93,
+      "u": "high_gorgon_slcc"
+    },
+    {
+      "n": "Hive Golem",
+      "s": "SLCC",
+      "c": 1,
+      "p": 86,
+      "u": "hive_golem_slcc"
+    },
+    {
+      "n": "Hiveskin",
+      "s": "SLCC",
+      "c": 1,
+      "p": 103,
+      "u": "hiveskin_slcc"
+    },
+    {
+      "n": "Hollow Knight",
+      "s": "SLCC",
+      "c": 1,
+      "p": 104,
+      "u": "hollow_knight_slcc"
+    },
+    {
+      "n": "Hope",
+      "s": "SLCC",
+      "c": 1,
+      "p": 105,
+      "u": "hope_slcc"
+    },
+    {
+      "n": "Hornsaw",
+      "s": "SLCC",
+      "c": 1,
+      "p": 106,
+      "u": "hornsaw_slcc"
+    },
+    {
+      "n": "Horror Beast",
+      "s": "SLCC",
+      "c": 1,
+      "p": 107,
+      "u": "horror_beast_slcc"
+    },
+    {
+      "n": "Howling Abomination",
+      "s": "SLCC",
+      "c": 1,
+      "p": 108,
+      "u": "howling_abomination_slcc"
+    },
+    {
+      "n": "Hunter's Hound",
+      "s": "SLCC",
+      "c": 1,
+      "p": 109,
+      "u": "hunter's_hound_slcc"
+    },
+    {
+      "n": "Huror",
+      "s": "SLCC",
+      "c": 1,
+      "p": 111,
+      "u": "huror_slcc"
+    },
+    {
+      "n": "Ice Basilisk",
+      "s": "SLCC",
+      "c": 1,
+      "p": 112,
+      "u": "ice_basilisk_slcc"
+    },
+    {
+      "n": "Ice Ghoul",
+      "s": "SLCC",
+      "c": 1,
+      "p": 113,
+      "u": "ice_ghoul_slcc"
+    },
+    {
+      "n": "Icewrack Dragon",
+      "s": "SLCC",
+      "c": 1,
+      "p": 58,
+      "u": "icewrack_dragon_slcc"
+    },
+    {
+      "n": "Imishakaia, the Crone of Bleached Bay",
+      "s": "SLCC",
+      "c": 1,
+      "p": 98,
+      "u": "imishakaia_the_crone_of_bleached_bay_slcc"
+    },
+    {
+      "n": "Inn-Wight",
+      "s": "SLCC",
+      "c": 1,
+      "p": 114,
+      "u": "inn-wight_slcc"
+    },
+    {
+      "n": "Iron Tusker",
+      "s": "SLCC",
+      "c": 1,
+      "p": 115,
+      "u": "iron_tusker_slcc"
+    },
+    {
+      "n": "Jack of Tears, King of the Carnival of Shadows",
+      "s": "SLCC",
+      "c": 1,
+      "p": 34,
+      "u": "jack_of_tears_king_of_the_carnival_of_shadows_slcc"
+    },
+    {
+      "n": "Jungle Squid",
+      "s": "SLCC",
+      "c": 1,
+      "p": 116,
+      "u": "jungle_squid_slcc"
+    },
+    {
+      "n": "Keel Crusher",
+      "s": "SLCC",
+      "c": 1,
+      "p": 118,
+      "u": "keel_crusher_slcc"
+    },
+    {
+      "n": "Lead Golem",
+      "s": "SLCC",
+      "c": 1,
+      "p": 88,
+      "u": "lead_golem_slcc"
+    },
+    {
+      "n": "Living Bog",
+      "s": "SLCC",
+      "c": 1,
+      "p": 119,
+      "u": "living_bog_slcc"
+    },
+    {
+      "n": "Love-scorned Soul",
+      "s": "SLCC",
+      "c": 1,
+      "p": 120,
+      "u": "love-scorned_soul_slcc"
+    },
+    {
+      "n": "Low Gorgon",
+      "s": "SLCC",
+      "c": 1,
+      "p": 93,
+      "u": "low_gorgon_slcc"
+    },
+    {
+      "n": "Lurker Below",
+      "s": "SLCC",
+      "c": 1,
+      "p": 121,
+      "u": "lurker_below_slcc"
+    },
+    {
+      "n": "Manster",
+      "s": "SLCC",
+      "c": 1,
+      "p": 122,
+      "u": "manster_slcc"
+    },
+    {
+      "n": "Marrow Knight",
+      "s": "SLCC",
+      "c": 1,
+      "p": 123,
+      "u": "marrow_knight_slcc"
+    },
+    {
+      "n": "Mechanoid Emulator",
+      "s": "SLCC",
+      "c": 1,
+      "p": 124,
+      "u": "mechanoid_emulator_slcc"
+    },
+    {
+      "n": "Memory-Eater",
+      "s": "SLCC",
+      "c": 1,
+      "p": 126,
+      "u": "memory-eater_slcc"
+    },
+    {
+      "n": "Mill Slug",
+      "s": "SLCC",
+      "c": 1,
+      "p": 127,
+      "u": "mill_slug_slcc"
+    },
+    {
+      "n": "Mist Murderer",
+      "s": "SLCC",
+      "c": 1,
+      "p": 128,
+      "u": "mist_murderer_slcc"
+    },
+    {
+      "n": "Mistwalker",
+      "s": "SLCC",
+      "c": 1,
+      "p": 129,
+      "u": "mistwalker_slcc"
+    },
+    {
+      "n": "Mithril Golem",
+      "s": "SLCC",
+      "c": 1,
+      "p": 89,
+      "u": "mithril_golem_slcc"
+    },
+    {
+      "n": "Mock Dragon",
+      "s": "SLCC",
+      "c": 1,
+      "p": 53,
+      "u": "mock_dragon_slcc"
+    },
+    {
+      "n": "Moon Cat",
+      "s": "SLCC",
+      "c": 1,
+      "p": 130,
+      "u": "moon_cat_slcc"
+    },
+    {
+      "n": "Morgaunt Commoner",
+      "s": "SLCC",
+      "c": 1,
+      "p": 132,
+      "u": "morgaunt_commoner_slcc"
+    },
+    {
+      "n": "Mosaic Custodian",
+      "s": "SLCC",
+      "c": 1,
+      "p": 44,
+      "u": "mosaic_custodian_slcc"
+    },
+    {
+      "n": "Murder Sprite",
+      "s": "SLCC",
+      "c": 1,
+      "p": 133,
+      "u": "murder_sprite_slcc"
+    },
+    {
+      "n": "Narleth",
+      "s": "SLCC",
+      "c": 1,
+      "p": 135,
+      "u": "narleth_slcc"
+    },
+    {
+      "n": "Night Tyrant",
+      "s": "SLCC",
+      "c": 1,
+      "p": 136,
+      "u": "night_tyrant_slcc"
+    },
+    {
+      "n": "Night-Touched Controller",
+      "s": "SLCC",
+      "c": 1,
+      "p": 138,
+      "u": "night-touched_controller_slcc"
+    },
+    {
+      "n": "Night-Touched Hound",
+      "s": "SLCC",
+      "c": 1,
+      "p": 138,
+      "u": "night-touched_hound_slcc"
+    },
+    {
+      "n": "Orafaun",
+      "s": "SLCC",
+      "c": 1,
+      "p": 140,
+      "u": "orafaun_slcc"
+    },
+    {
+      "n": "Pain Doll",
+      "s": "SLCC",
+      "c": 1,
+      "p": 141,
+      "u": "pain_doll_slcc"
+    },
+    {
+      "n": "Pestilite",
+      "s": "SLCC",
+      "c": 1,
+      "p": 142,
+      "u": "pestilite_slcc"
+    },
+    {
+      "n": "Pilfer Pixie",
+      "s": "SLCC",
+      "c": 1,
+      "p": 143,
+      "u": "pilfer_pixie_slcc"
+    },
+    {
+      "n": "Plaguecat",
+      "s": "SLCC",
+      "c": 1,
+      "p": 144,
+      "u": "plaguecat_slcc"
+    },
+    {
+      "n": "Poisonbearer Ghoul",
+      "s": "SLCC",
+      "c": 1,
+      "p": 82,
+      "u": "poisonbearer_ghoul_slcc"
+    },
+    {
+      "n": "Proud",
+      "s": "SLCC",
+      "c": 1,
+      "p": 145,
+      "u": "proud_slcc"
+    },
+    {
+      "n": "Quicksilver Stalker",
+      "s": "SLCC",
+      "c": 1,
+      "p": 146,
+      "u": "quicksilver_stalker_slcc"
+    },
+    {
+      "n": "Red Witch Slitherin",
+      "s": "SLCC",
+      "c": 1,
+      "p": 166,
+      "u": "red_witch_slitherin_slcc"
+    },
+    {
+      "n": "Remembrance",
+      "s": "SLCC",
+      "c": 1,
+      "p": 147,
+      "u": "remembrance_slcc"
+    },
+    {
+      "n": "Sage Camel",
+      "s": "SLCC",
+      "c": 1,
+      "p": 150,
+      "u": "sage_camel_slcc"
+    },
+    {
+      "n": "Sand Wyvern",
+      "s": "SLCC",
+      "c": 1,
+      "p": 151,
+      "u": "sand_wyvern_slcc"
+    },
+    {
+      "n": "Sandmasker",
+      "s": "SLCC",
+      "c": 1,
+      "p": 152,
+      "u": "sandmasker_slcc"
+    },
+    {
+      "n": "Scar Twin",
+      "s": "SLCC",
+      "c": 1,
+      "p": 153,
+      "u": "scar_twin_slcc"
+    },
+    {
+      "n": "Searing Wind",
+      "s": "SLCC",
+      "c": 1,
+      "p": 154,
+      "u": "searing_wind_slcc"
+    },
+    {
+      "n": "Seawrack Dragon",
+      "s": "SLCC",
+      "c": 1,
+      "p": 60,
+      "u": "seawrack_dragon_slcc"
+    },
+    {
+      "n": "Serpent Golem",
+      "s": "SLCC",
+      "c": 1,
+      "p": 91,
+      "u": "serpent_golem_slcc"
+    },
+    {
+      "n": "Serpent Root",
+      "s": "SLCC",
+      "c": 1,
+      "p": 155,
+      "u": "serpent_root_slcc"
+    },
+    {
+      "n": "Shackledeath",
+      "s": "SLCC",
+      "c": 1,
+      "p": 156,
+      "u": "shackledeath_slcc"
+    },
+    {
+      "n": "Shadow Raven",
+      "s": "SLCC",
+      "c": 1,
+      "p": 157,
+      "u": "shadow_raven_slcc"
+    },
+    {
+      "n": "Skullworm",
+      "s": "SLCC",
+      "c": 1,
+      "p": 158,
+      "u": "skullworm_slcc"
+    },
+    {
+      "n": "Skyquill",
+      "s": "SLCC",
+      "c": 1,
+      "p": 159,
+      "u": "skyquill_slcc"
+    },
+    {
+      "n": "Slaver's Pet",
+      "s": "SLCC",
+      "c": 1,
+      "p": 160,
+      "u": "slaver's_pet_slcc"
+    },
+    {
+      "n": "Sleet Devil",
+      "s": "SLCC",
+      "c": 1,
+      "p": 161,
+      "u": "sleet_devil_slcc"
+    },
+    {
+      "n": "Slime Reaver",
+      "s": "SLCC",
+      "c": 1,
+      "p": 162,
+      "u": "slime_reaver_slcc"
+    },
+    {
+      "n": "Slitherin",
+      "s": "SLCC",
+      "c": 1,
+      "p": 164,
+      "u": "slitherin_slcc"
+    },
+    {
+      "n": "Sour Grub",
+      "s": "SLCC",
+      "c": 1,
+      "p": 167,
+      "u": "sour_grub_slcc"
+    },
+    {
+      "n": "Spider-Eye Goblin",
+      "s": "SLCC",
+      "c": 1,
+      "p": 85,
+      "u": "spider-eye_goblin_slcc"
+    },
+    {
+      "n": "Spirit of the Depths",
+      "s": "SLCC",
+      "c": 1,
+      "p": 168,
+      "u": "spirit_of_the_depths_slcc"
+    },
+    {
+      "n": "Steel Beetle",
+      "s": "SLCC",
+      "c": 1,
+      "p": 169,
+      "u": "steel_beetle_slcc"
+    },
+    {
+      "n": "Steppe Troll",
+      "s": "SLCC",
+      "c": 1,
+      "p": 182,
+      "u": "steppe_troll_slcc"
+    },
+    {
+      "n": "Steppe Troll Shaman",
+      "s": "SLCC",
+      "c": 1,
+      "p": 183,
+      "u": "steppe_troll_shaman_slcc"
+    },
+    {
+      "n": "Stonebuilder Ooze",
+      "s": "SLCC",
+      "c": 1,
+      "p": 139,
+      "u": "stonebuilder_ooze_slcc"
+    },
+    {
+      "n": "Stormwrack Dragon",
+      "s": "SLCC",
+      "c": 1,
+      "p": 62,
+      "u": "stormwrack_dragon_slcc"
+    },
+    {
+      "n": "Strife Elemental",
+      "s": "SLCC",
+      "c": 1,
+      "p": 170,
+      "u": "strife_elemental_slcc"
+    },
+    {
+      "n": "Sundered Woman",
+      "s": "SLCC",
+      "c": 1,
+      "p": 171,
+      "u": "sundered_woman_slcc"
+    },
+    {
+      "n": "Sutak",
+      "s": "SLCC",
+      "c": 1,
+      "p": 172,
+      "u": "sutak_slcc"
+    },
+    {
+      "n": "Swarm of Flesh Strippers",
+      "s": "SLCC",
+      "c": 1,
+      "p": 77,
+      "u": "swarm_of_flesh_strippers_slcc"
+    },
+    {
+      "n": "Swarm of Wyrmspawn Young",
+      "s": "SLCC",
+      "c": 1,
+      "p": 202,
+      "u": "swarm_of_wyrmspawn_young_slcc"
+    },
+    {
+      "n": "Tar Beetle",
+      "s": "SLCC",
+      "c": 1,
+      "p": 173,
+      "u": "tar_beetle_slcc"
+    },
+    {
+      "n": "Tattooed Corpse",
+      "s": "SLCC",
+      "c": 1,
+      "p": 174,
+      "u": "tattooed_corpse_slcc"
+    },
+    {
+      "n": "Tent Bird",
+      "s": "SLCC",
+      "c": 1,
+      "p": 175,
+      "u": "tent_bird_slcc"
+    },
+    {
+      "n": "Termanan Warhorse",
+      "s": "SLCC",
+      "c": 1,
+      "p": 183,
+      "u": "termanan_warhorse_slcc"
+    },
+    {
+      "n": "Thulkan",
+      "s": "SLCC",
+      "c": 1,
+      "p": 176,
+      "u": "thulkan_slcc"
+    },
+    {
+      "n": "Thunder Orb",
+      "s": "SLCC",
+      "c": 1,
+      "p": 177,
+      "u": "thunder_orb_slcc"
+    },
+    {
+      "n": "Thunderbones",
+      "s": "SLCC",
+      "c": 1,
+      "p": 178,
+      "u": "thunderbones_slcc"
+    },
+    {
+      "n": "Treacherous Thief",
+      "s": "SLCC",
+      "c": 1,
+      "p": 188,
+      "u": "treacherous_thief_slcc"
+    },
+    {
+      "n": "Tree Giant",
+      "s": "SLCC",
+      "c": 1,
+      "p": 179,
+      "u": "tree_giant_slcc"
+    },
+    {
+      "n": "Trogodon",
+      "s": "SLCC",
+      "c": 1,
+      "p": 180,
+      "u": "trogodon_slcc"
+    },
+    {
+      "n": "Unitaur",
+      "s": "SLCC",
+      "c": 1,
+      "p": 189,
+      "u": "unitaur_slcc"
+    },
+    {
+      "n": "Vangal's Chosen",
+      "s": "SLCC",
+      "c": 1,
+      "p": 190,
+      "u": "vangal's_chosen_slcc"
+    },
+    {
+      "n": "Vengaurak",
+      "s": "SLCC",
+      "c": 1,
+      "p": 191,
+      "u": "vengaurak_slcc"
+    },
+    {
+      "n": "Vrail",
+      "s": "SLCC",
+      "c": 1,
+      "p": 193,
+      "u": "vrail_slcc"
+    },
+    {
+      "n": "Web Reaver",
+      "s": "SLCC",
+      "c": 1,
+      "p": 195,
+      "u": "web_reaver_slcc"
+    },
+    {
+      "n": "Willow Tree Warrior",
+      "s": "SLCC",
+      "c": 1,
+      "p": 196,
+      "u": "willow_tree_warrior_slcc"
+    },
+    {
+      "n": "Windigo",
+      "s": "SLCC",
+      "c": 1,
+      "p": 197,
+      "u": "windigo_slcc"
+    },
+    {
+      "n": "Windrider",
+      "s": "SLCC",
+      "c": 1,
+      "p": 199,
+      "u": "windrider_slcc"
+    },
+    {
+      "n": "Witch Totem",
+      "s": "SLCC",
+      "c": 1,
+      "p": 200,
+      "u": "witch_totem_slcc"
+    },
+    {
+      "n": "Woods Haunt",
+      "s": "SLCC",
+      "c": 1,
+      "p": 201,
+      "u": "woods_haunt_slcc"
+    },
+    {
+      "n": "Wyrmspawn Adult",
+      "s": "SLCC",
+      "c": 1,
+      "p": 202,
+      "u": "wyrmspawn_adult_slcc"
+    },
+    {
+      "n": "Yshalla, Hag of the Icy Winds",
+      "s": "SLCC",
+      "c": 1,
+      "p": 100,
+      "u": "yshalla_hag_of_the_icy_winds_slcc"
+    },
+    {
       "n": "Mumbling Mouther",
       "s": "COMAberration",
       "c": 1,
@@ -35899,643 +36585,6 @@
   ],
   "i": [
     {
-      "n": "+2 Ring of Protection",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 263,
-      "u": "+2_ring_of_protection_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "+2 Studded Leather Armor of Acid Resistance",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 271,
-      "u": "+2_studded_leather_armor_of_acid_resistance_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "+2 Studded White Dragon Leather Armor of Cold Resistance",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 267,
-      "u": "+2_studded_white_dragon_leather_armor_of_cold_resistance_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Agony (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "agony_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Agony (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 202,
-      "u": "agony_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Agony (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "agony_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Armor of the Valiant Soul (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "armor_of_the_valiant_soul_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Armor of the Valiant Soul (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 202,
-      "u": "armor_of_the_valiant_soul_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Armor of the Valiant Soul (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "armor_of_the_valiant_soul_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Azuremite",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 141,
-      "u": "azuremite_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Boots of Haste",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 194,
-      "u": "boots_of_haste_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Boots of the Vigilant",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 194,
-      "u": "boots_of_the_vigilant_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Cabal's Ruin (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "cabal's_ruin_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Cabal's Ruin (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 203,
-      "u": "cabal's_ruin_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Cabal's Ruin (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "cabal's_ruin_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Cataclysm Bolts",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 194,
-      "u": "cataclysm_bolts_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Circlet of Barbed Vision (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "circlet_of_barbed_vision_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Circlet of Barbed Vision (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 203,
-      "u": "circlet_of_barbed_vision_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Circlet of Barbed Vision (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "circlet_of_barbed_vision_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Circlet of Wisdom",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 263,
-      "u": "circlet_of_wisdom_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Coat of the Crest",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 194,
-      "u": "coat_of_the_crest_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Condemner (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "condemner_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Condemner (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 204,
-      "u": "condemner_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Condemner (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "condemner_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Corecut Dagger",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 195,
-      "u": "corecut_dagger_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Dagger of Denial",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 195,
-      "u": "dagger_of_denial_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Deathwalker's Ward (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "deathwalker's_ward_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Deathwalker's Ward (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 204,
-      "u": "deathwalker's_ward_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Deathwalker's Ward (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "deathwalker's_ward_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Doublet of Dramatic Demise",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 195,
-      "u": "doublet_of_dramatic_demise_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Dynamite",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 100,
-      "u": "dynamite_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Earthboard",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 198,
-      "u": "earthboard_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Echo Stone",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 195,
-      "u": "echo_stone_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Fenthras (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "fenthras_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Fenthras (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 205,
-      "u": "fenthras_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Fenthras (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "fenthras_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Flamefriend Lantern",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 198,
-      "u": "flamefriend_lantern_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Gluebomb",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 100,
-      "u": "gluebomb_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Graz'tchar, the Decadent End",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 195,
-      "u": "graz'tchar_the_decadent_end_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Honor's Last Stand (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "honor's_last_stand_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Honor's Last Stand (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 206,
-      "u": "honor's_last_stand_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Honor's Last Stand (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "honor's_last_stand_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Inescapable Lash",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 195,
-      "u": "inescapable_lash_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Kiss of the Changebringer (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "kiss_of_the_changebringer_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Kiss of the Changebringer (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 206,
-      "u": "kiss_of_the_changebringer_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Kiss of the Changebringer (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "kiss_of_the_changebringer_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Magician's Judge",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 196,
-      "u": "magician's_judge_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Mirror of Infinite Transpondence",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 196,
-      "u": "mirror_of_infinite_transpondence_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Mythcarver (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "mythcarver_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Mythcarver (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 207,
-      "u": "mythcarver_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Mythcarver (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "mythcarver_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Oloore Root Teabag",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 85,
-      "u": "oloore_root_teabag_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Plainscow",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 248,
-      "u": "plainscow_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Plate of the Dawnmartyr (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "plate_of_the_dawnmartyr_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Plate of the Dawnmartyr (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 208,
-      "u": "plate_of_the_dawnmartyr_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Plate of the Dawnmartyr (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "plate_of_the_dawnmartyr_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Pyremaul (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "pyremaul_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Pyremaul (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 208,
-      "u": "pyremaul_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Pyremaul (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "pyremaul_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Raven's Slumber",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 197,
-      "u": "raven's_slumber_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Residuum",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 75,
-      "u": "residuum_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Residuum Enchanting Slate",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 75,
-      "u": "residuum_enchanting_slate_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Rod of Mercurial Form",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 197,
-      "u": "rod_of_mercurial_form_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Skysail",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 199,
-      "u": "skysail_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Skyship",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 137,
-      "u": "skyship_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Spire of Conflux (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "spire_of_conflux_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Spire of Conflux (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 209,
-      "u": "spire_of_conflux_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Spire of Conflux (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "spire_of_conflux_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Star Razor (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "star_razor_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Star Razor (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 210,
-      "u": "star_razor_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Star Razor (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "star_razor_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Stink Bomb",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 100,
-      "u": "stink_bomb_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Stormrider Boots",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 197,
-      "u": "stormrider_boots_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Summer's Dance",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 197,
-      "u": "summer's_dance_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Sunbeam Compass",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 143,
-      "u": "sunbeam_compass_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Suude (Blue)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 85,
-      "u": "suude_(blue)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Suude (Brown)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 85,
-      "u": "suude_(brown)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Suude (Red)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 85,
-      "u": "suude_(red)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Tinkertop Boltblaster 1000",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 197,
-      "u": "tinkertop_boltblaster_1000_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Titanstone Knuckles (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "titanstone_knuckles_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Titanstone Knuckles (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 211,
-      "u": "titanstone_knuckles_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Titanstone Knuckles (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "titanstone_knuckles_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Whisper (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "whisper_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Whisper (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 211,
-      "u": "whisper_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Whisper (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "whisper_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Whitestone",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 75,
-      "u": "whitestone_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Wraps of Dyamak (Awakened)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "wraps_of_dyamak_(awakened)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Wraps of Dyamak (Dormant)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 212,
-      "u": "wraps_of_dyamak_(dormant)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Wraps of Dyamak (Exalted)",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 0,
-      "u": "wraps_of_dyamak_(exalted)_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Writing Kit",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 183,
-      "u": "writing_kit_taldoreicampaignsettingreborn"
-    },
-    {
-      "n": "Zeal",
-      "s": "TalDoreiCampaignSettingReborn",
-      "c": 5,
-      "p": 85,
-      "u": "zeal_taldoreicampaignsettingreborn"
-    },
-    {
       "n": "Agony",
       "s": "TalDorei",
       "c": 5,
@@ -36982,6 +37031,230 @@
       "c": 5,
       "p": 368,
       "u": "waning_moon_fleemortals"
+    },
+    {
+      "n": "Altar of Unyielding Faith",
+      "s": "SaF",
+      "c": 5,
+      "p": 246,
+      "u": "altar_of_unyielding_faith_saf"
+    },
+    {
+      "n": "Armor of St. Gaed the Confessor",
+      "s": "SaF",
+      "c": 5,
+      "p": 144,
+      "u": "armor_of_st._gaed_the_confessor_saf"
+    },
+    {
+      "n": "Candles of Accord",
+      "s": "SaF",
+      "c": 5,
+      "p": 246,
+      "u": "candles_of_accord_saf"
+    },
+    {
+      "n": "Codex Dryadalis",
+      "s": "SaF",
+      "c": 5,
+      "p": 253,
+      "u": "codex_dryadalis_saf"
+    },
+    {
+      "n": "Codex Ignis",
+      "s": "SaF",
+      "c": 5,
+      "p": 255,
+      "u": "codex_ignis_saf"
+    },
+    {
+      "n": "Codex Incabulum",
+      "s": "SaF",
+      "c": 5,
+      "p": 250,
+      "u": "codex_incabulum_saf"
+    },
+    {
+      "n": "Codex Miror",
+      "s": "SaF",
+      "c": 5,
+      "p": 254,
+      "u": "codex_miror_saf"
+    },
+    {
+      "n": "Codex Mortis",
+      "s": "SaF",
+      "c": 5,
+      "p": 257,
+      "u": "codex_mortis_saf"
+    },
+    {
+      "n": "Codex Multiversalis",
+      "s": "SaF",
+      "c": 5,
+      "p": 259,
+      "u": "codex_multiversalis_saf"
+    },
+    {
+      "n": "Diplomat's Pouch",
+      "s": "SaF",
+      "c": 5,
+      "p": 259,
+      "u": "diplomat's_pouch_saf"
+    },
+    {
+      "n": "Disruptor",
+      "s": "SaF",
+      "c": 5,
+      "p": 259,
+      "u": "disruptor_saf"
+    },
+    {
+      "n": "Foxglove Bow",
+      "s": "SaF",
+      "c": 5,
+      "p": 260,
+      "u": "foxglove_bow_saf"
+    },
+    {
+      "n": "Glory",
+      "s": "SaF",
+      "c": 5,
+      "p": 260,
+      "u": "glory_saf"
+    },
+    {
+      "n": "Grace",
+      "s": "SaF",
+      "c": 5,
+      "p": 144,
+      "u": "grace_saf"
+    },
+    {
+      "n": "Harvest",
+      "s": "SaF",
+      "c": 5,
+      "p": 261,
+      "u": "harvest_saf"
+    },
+    {
+      "n": "High Templar's Glaive",
+      "s": "SaF",
+      "c": 5,
+      "p": 261,
+      "u": "high_templar's_glaive_saf"
+    },
+    {
+      "n": "Mantle of Regency",
+      "s": "SaF",
+      "c": 5,
+      "p": 261,
+      "u": "mantle_of_regency_saf"
+    },
+    {
+      "n": "Obey",
+      "s": "SaF",
+      "c": 5,
+      "p": 262,
+      "u": "obey_saf"
+    },
+    {
+      "n": "Potion of Enhance Ability",
+      "s": "SaF",
+      "c": 5,
+      "p": 144,
+      "u": "potion_of_enhance_ability_saf"
+    },
+    {
+      "n": "Psionic Crystal",
+      "s": "SaF",
+      "c": 5,
+      "p": 262,
+      "u": "psionic_crystal_saf"
+    },
+    {
+      "n": "Spymaster's Cloak",
+      "s": "SaF",
+      "c": 5,
+      "p": 262,
+      "u": "spymaster's_cloak_saf"
+    },
+    {
+      "n": "Surveyor's Compass",
+      "s": "SaF",
+      "c": 5,
+      "p": 263,
+      "u": "surveyor's_compass_saf"
+    },
+    {
+      "n": "Sword of the Demon Knight",
+      "s": "SaF",
+      "c": 5,
+      "p": 263,
+      "u": "sword_of_the_demon_knight_saf"
+    },
+    {
+      "n": "The Chronos Codex",
+      "s": "SaF",
+      "c": 5,
+      "p": 256,
+      "u": "the_chronos_codex_saf"
+    },
+    {
+      "n": "The Codex Automata",
+      "s": "SaF",
+      "c": 5,
+      "p": 251,
+      "u": "the_codex_automata_saf"
+    },
+    {
+      "n": "The Codex Terragnosis",
+      "s": "SaF",
+      "c": 5,
+      "p": 247,
+      "u": "the_codex_terragnosis_saf"
+    },
+    {
+      "n": "The Codex Umbra",
+      "s": "SaF",
+      "c": 5,
+      "p": 249,
+      "u": "the_codex_umbra_saf"
+    },
+    {
+      "n": "The Tapestry of Reweaving",
+      "s": "SaF",
+      "c": 5,
+      "p": 263,
+      "u": "the_tapestry_of_reweaving_saf"
+    },
+    {
+      "n": "The Tyrant's Twinblades, Vincere and Punire",
+      "s": "SaF",
+      "c": 5,
+      "p": 264,
+      "u": "the_tyrant's_twinblades_vincere_and_punire_saf"
+    },
+    {
+      "n": "Velorin's Laboratory",
+      "s": "SaF",
+      "c": 5,
+      "p": 264,
+      "u": "velorin's_laboratory_saf"
+    },
+    {
+      "n": "Whispering Stone of Warning",
+      "s": "SaF",
+      "c": 5,
+      "p": 264,
+      "u": "whispering_stone_of_warning_saf"
+    },
+    {
+      "n": "Wound",
+      "s": "SaF",
+      "c": 5,
+      "p": 144,
+      "u": "wound_saf"
     },
     {
       "n": "Aastrika's Crown",
@@ -42612,6 +42885,76 @@
       "u": "wind_stones_exploringeberron24"
     },
     {
+      "n": "Crossbow Silencer",
+      "s": "ChroniclesOfEberron",
+      "c": 5,
+      "p": 16,
+      "u": "crossbow_silencer_chroniclesofeberron"
+    },
+    {
+      "n": "Sentira Shard (Anxiety)",
+      "s": "ChroniclesOfEberron",
+      "c": 5,
+      "p": 186,
+      "u": "sentira_shard_(anxiety)_chroniclesofeberron"
+    },
+    {
+      "n": "Sentira Shard (Disgust)",
+      "s": "ChroniclesOfEberron",
+      "c": 5,
+      "p": 187,
+      "u": "sentira_shard_(disgust)_chroniclesofeberron"
+    },
+    {
+      "n": "Sentira Shard (Fear)",
+      "s": "ChroniclesOfEberron",
+      "c": 5,
+      "p": 187,
+      "u": "sentira_shard_(fear)_chroniclesofeberron"
+    },
+    {
+      "n": "Sentira Shard (Misery)",
+      "s": "ChroniclesOfEberron",
+      "c": 5,
+      "p": 187,
+      "u": "sentira_shard_(misery)_chroniclesofeberron"
+    },
+    {
+      "n": "Sentira Shard (Tranquility)",
+      "s": "ChroniclesOfEberron",
+      "c": 5,
+      "p": 187,
+      "u": "sentira_shard_(tranquility)_chroniclesofeberron"
+    },
+    {
+      "n": "Spellbolt (1st Level)",
+      "s": "ChroniclesOfEberron",
+      "c": 5,
+      "p": 17,
+      "u": "spellbolt_(1st_level)_chroniclesofeberron"
+    },
+    {
+      "n": "Spellbolt (2nd Level)",
+      "s": "ChroniclesOfEberron",
+      "c": 5,
+      "p": 17,
+      "u": "spellbolt_(2nd_level)_chroniclesofeberron"
+    },
+    {
+      "n": "Spellbolt (3rd Level)",
+      "s": "ChroniclesOfEberron",
+      "c": 5,
+      "p": 17,
+      "u": "spellbolt_(3rd_level)_chroniclesofeberron"
+    },
+    {
+      "n": "Spellbolt (Cantrip)",
+      "s": "ChroniclesOfEberron",
+      "c": 5,
+      "p": 17,
+      "u": "spellbolt_(cantrip)_chroniclesofeberron"
+    },
+    {
       "n": "Mithril Mail-shirt",
       "s": "TLotRR",
       "c": 5,
@@ -46315,6 +46658,20 @@
       "u": "stasis_cage_bookoffiends"
     },
     {
+      "n": "Foolscap",
+      "s": "SLCC",
+      "c": 5,
+      "p": 33,
+      "u": "foolscap_slcc"
+    },
+    {
+      "n": "The Laughing Mask",
+      "s": "SLCC",
+      "c": 5,
+      "p": 33,
+      "u": "the_laughing_mask_slcc"
+    },
+    {
       "n": "Mind Carapace Armor (Kami)",
       "s": "KamiES",
       "c": 5,
@@ -46338,7 +46695,6 @@
   ],
   "m": {
     "s": {
-      "TalDoreiCampaignSettingReborn": "data/bestiary/bestiary-TalDoreiCampaignSettingReborn.json",
       "TalDorei": "data/bestiary/bestiary-TalDorei.json",
       "ToB": "data/bestiary/bestiary-ToB.json",
       "ToB1-2023": "data/bestiary/bestiary-ToB1-2023.json",
@@ -46349,6 +46705,7 @@
       "FMprev": "data/bestiary/bestiary-FMprev.json",
       "FMp1": "data/bestiary/bestiary-FMp1.json",
       "FleeMortals": "data/bestiary/bestiary-FleeMortals.json",
+      "SaF": "data/bestiary/bestiary-SaF.json",
       "WhereEvilLives": "data/bestiary/bestiary-WhereEvilLives.json",
       "DungeonsDrakkenheim": "data/bestiary/bestiary-DungeonsDrakkenheim.json",
       "MonstersOfDrakkenheim": "data/bestiary/bestiary-MonstersOfDrakkenheim.json",
@@ -46363,6 +46720,7 @@
       "DarkMatter24": "data/bestiary/bestiary-DarkMatter24.json",
       "ExploringEberron": "data/bestiary/bestiary-ExploringEberron.json",
       "ExploringEberron24": "data/bestiary/bestiary-ExploringEberron24.json",
+      "ChroniclesOfEberron": "data/bestiary/bestiary-ChroniclesOfEberron.json",
       "TLotRR": "data/bestiary/bestiary-TLotRR.json",
       "HelianasGuidetoMonsterHunting": "data/bestiary/bestiary-HelianasGuidetoMonsterHunting.json",
       "AotA": "data/bestiary/bestiary-AotA.json",
@@ -46371,8 +46729,8 @@
       "LLCompendiumOfBeasts": "data/bestiary/bestiary-LLCompendiumOfBeasts.json",
       "LLCompendiumOfBeastsDinosaurs": "data/bestiary/bestiary-LLCompendiumOfBeastsDinosaurs.json",
       "FEF": "data/bestiary/bestiary-FEF.json",
-      "PB5E": "data/bestiary/bestiary-PB5E.json",
       "BookofFiends": "data/bestiary/bestiary-BookofFiends.json",
+      "SLCC": "data/bestiary/bestiary-SLCC.json",
       "COMAberration": "data/bestiary/bestiary-COMAberration.json",
       "COMAberrationLegendary": "data/bestiary/bestiary-COMAberrationLegendary.json",
       "COMCelestial": "data/bestiary/bestiary-COMCelestial.json",
@@ -46393,7 +46751,6 @@
   },
   "it": {
     "s": {
-      "TalDoreiCampaignSettingReborn": "data/items/items-TalDoreiCampaignSettingReborn.json",
       "TalDorei": "data/items/items-TalDorei.json",
       "ToB": "data/items/items-ToB.json",
       "ToB1-2023": "data/items/items-ToB1-2023.json",
@@ -46403,6 +46760,7 @@
       "FMprev": "data/items/items-FMprev.json",
       "FMp1": "data/items/items-FMp1.json",
       "FleeMortals": "data/items/items-FleeMortals.json",
+      "SaF": "data/items/items-SaF.json",
       "WhereEvilLives": "data/items/items-WhereEvilLives.json",
       "DungeonsDrakkenheim": "data/items/items-DungeonsDrakkenheim.json",
       "MonstersOfDrakkenheim": "data/items/items-MonstersOfDrakkenheim.json",
@@ -46417,12 +46775,14 @@
       "DarkMatter24": "data/items/items-DarkMatter24.json",
       "ExploringEberron": "data/items/items-ExploringEberron.json",
       "ExploringEberron24": "data/items/items-ExploringEberron24.json",
+      "ChroniclesOfEberron": "data/items/items-ChroniclesOfEberron.json",
       "TLotRR": "data/items/items-TLotRR.json",
       "HelianasGuidetoMonsterHunting": "data/items/items-HelianasGuidetoMonsterHunting.json",
       "AotA": "data/items/items-AotA.json",
       "RotH": "data/items/items-RotH.json",
       "underworld": "data/items/items-underworld.json",
       "BookofFiends": "data/items/items-BookofFiends.json",
+      "SLCC": "data/items/items-SLCC.json",
       "KamiES": "data/items/items-KamiES.json"
     }
   }
