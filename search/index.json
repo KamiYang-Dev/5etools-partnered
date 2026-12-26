@@ -20049,6 +20049,1588 @@
       "u": "water_elemental_dungeonsdrakkenheim"
     },
     {
+      "n": "Aberrant Host",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 217,
+      "u": "aberrant_host_monstersofdrakkenheim"
+    },
+    {
+      "n": "Academy Apprentice",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 337,
+      "u": "academy_apprentice_monstersofdrakkenheim"
+    },
+    {
+      "n": "Academy Grandmaster",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 339,
+      "u": "academy_grandmaster_monstersofdrakkenheim"
+    },
+    {
+      "n": "Academy Mage",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 337,
+      "u": "academy_mage_monstersofdrakkenheim"
+    },
+    {
+      "n": "Academy Outcast",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 339,
+      "u": "academy_outcast_monstersofdrakkenheim"
+    },
+    {
+      "n": "Adult Delerium Dragon",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 296,
+      "u": "adult_delerium_dragon_monstersofdrakkenheim"
+    },
+    {
+      "n": "Agog",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 292,
+      "u": "agog_monstersofdrakkenheim"
+    },
+    {
+      "n": "Alienist",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 182,
+      "u": "alienist_monstersofdrakkenheim"
+    },
+    {
+      "n": "Allopine",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 293,
+      "u": "allopine_monstersofdrakkenheim"
+    },
+    {
+      "n": "Amalgamation",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 24,
+      "u": "amalgamation_monstersofdrakkenheim"
+    },
+    {
+      "n": "Ancient Delerium Dragon",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 297,
+      "u": "ancient_delerium_dragon_monstersofdrakkenheim"
+    },
+    {
+      "n": "Animated Delerium Sludge",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 46,
+      "u": "animated_delerium_sludge_monstersofdrakkenheim"
+    },
+    {
+      "n": "Anomollusk",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 26,
+      "u": "anomollusk_monstersofdrakkenheim"
+    },
+    {
+      "n": "Apex",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 195,
+      "u": "apex_monstersofdrakkenheim"
+    },
+    {
+      "n": "Arcane Wraith",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 27,
+      "u": "arcane_wraith_monstersofdrakkenheim"
+    },
+    {
+      "n": "Ascendant Vladimir von Drakken",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 265,
+      "u": "ascendant_vladimir_von_drakken_monstersofdrakkenheim"
+    },
+    {
+      "n": "Beetle Knight",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 28,
+      "u": "beetle_knight_monstersofdrakkenheim"
+    },
+    {
+      "n": "Belfray",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 29,
+      "u": "belfray_monstersofdrakkenheim"
+    },
+    {
+      "n": "Big Linda",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 30,
+      "u": "big_linda_monstersofdrakkenheim"
+    },
+    {
+      "n": "Bigger Linda",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 31,
+      "u": "bigger_linda_monstersofdrakkenheim"
+    },
+    {
+      "n": "Blackjack Mel",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 351,
+      "u": "blackjack_mel_monstersofdrakkenheim"
+    },
+    {
+      "n": "Bloated Dreg",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 93,
+      "u": "bloated_dreg_monstersofdrakkenheim"
+    },
+    {
+      "n": "Bloated Hive",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 32,
+      "u": "bloated_hive_monstersofdrakkenheim"
+    },
+    {
+      "n": "Blood Leech",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 204,
+      "u": "blood_leech_monstersofdrakkenheim"
+    },
+    {
+      "n": "Body Snatcher",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 196,
+      "u": "body_snatcher_monstersofdrakkenheim"
+    },
+    {
+      "n": "Bojack",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 35,
+      "u": "bojack_monstersofdrakkenheim"
+    },
+    {
+      "n": "Cacophonous Chimera",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 36,
+      "u": "cacophonous_chimera_monstersofdrakkenheim"
+    },
+    {
+      "n": "Captain Ansom Lang",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 364,
+      "u": "captain_ansom_lang_monstersofdrakkenheim"
+    },
+    {
+      "n": "Cerebrograft",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 197,
+      "u": "cerebrograft_monstersofdrakkenheim"
+    },
+    {
+      "n": "Chemist",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 183,
+      "u": "chemist_monstersofdrakkenheim"
+    },
+    {
+      "n": "Chemystral",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 198,
+      "u": "chemystral_monstersofdrakkenheim"
+    },
+    {
+      "n": "Chitinous Dreg",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 94,
+      "u": "chitinous_dreg_monstersofdrakkenheim"
+    },
+    {
+      "n": "Chitter",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 38,
+      "u": "chitter_monstersofdrakkenheim"
+    },
+    {
+      "n": "Chorus",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 53,
+      "u": "chorus_monstersofdrakkenheim"
+    },
+    {
+      "n": "Congregation",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 345,
+      "u": "congregation_monstersofdrakkenheim"
+    },
+    {
+      "n": "Crater Wurm",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 39,
+      "u": "crater_wurm_monstersofdrakkenheim"
+    },
+    {
+      "n": "Crimson Countess",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 169,
+      "u": "crimson_countess_monstersofdrakkenheim"
+    },
+    {
+      "n": "Crimson Knight",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 239,
+      "u": "crimson_knight_monstersofdrakkenheim"
+    },
+    {
+      "n": "Crypt-Starved Vladimir von Drakken",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 261,
+      "u": "crypt-starved_vladimir_von_drakken_monstersofdrakkenheim"
+    },
+    {
+      "n": "Crystalline Dreg",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 95,
+      "u": "crystalline_dreg_monstersofdrakkenheim"
+    },
+    {
+      "n": "Cyclopean Hulk",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 105,
+      "u": "cyclopean_hulk_monstersofdrakkenheim"
+    },
+    {
+      "n": "Dark Confessor",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 241,
+      "u": "dark_confessor_monstersofdrakkenheim"
+    },
+    {
+      "n": "Dark Growth",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 40,
+      "u": "dark_growth_monstersofdrakkenheim"
+    },
+    {
+      "n": "Dark Growth Shambler",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 41,
+      "u": "dark_growth_shambler_monstersofdrakkenheim"
+    },
+    {
+      "n": "Deep Dreg Warrior",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 155,
+      "u": "deep_dreg_warrior_monstersofdrakkenheim"
+    },
+    {
+      "n": "Deep Knight",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 156,
+      "u": "deep_knight_monstersofdrakkenheim"
+    },
+    {
+      "n": "Deep Siren",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 157,
+      "u": "deep_siren_monstersofdrakkenheim"
+    },
+    {
+      "n": "Delerium Dragon Wyrmling",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 295,
+      "u": "delerium_dragon_wyrmling_monstersofdrakkenheim"
+    },
+    {
+      "n": "Delerium Dreg",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 92,
+      "u": "delerium_dreg_monstersofdrakkenheim"
+    },
+    {
+      "n": "Digipede",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 42,
+      "u": "digipede_monstersofdrakkenheim"
+    },
+    {
+      "n": "Disembodied Psyche",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 199,
+      "u": "disembodied_psyche_monstersofdrakkenheim"
+    },
+    {
+      "n": "Displacer Dreg",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 96,
+      "u": "displacer_dreg_monstersofdrakkenheim"
+    },
+    {
+      "n": "Dr. Everett Freed, Reanimator",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 188,
+      "u": "dr._everett_freed_reanimator_monstersofdrakkenheim"
+    },
+    {
+      "n": "Drakkenheim Sewer Gator",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 43,
+      "u": "drakkenheim_sewer_gator_monstersofdrakkenheim"
+    },
+    {
+      "n": "Druid of the Sanguine Rite",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 243,
+      "u": "druid_of_the_sanguine_rite_monstersofdrakkenheim"
+    },
+    {
+      "n": "Effulgent Cnidarian",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 45,
+      "u": "effulgent_cnidarian_monstersofdrakkenheim"
+    },
+    {
+      "n": "Eldrick Runeweaver",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 341,
+      "u": "eldrick_runeweaver_monstersofdrakkenheim"
+    },
+    {
+      "n": "Eldritch Cataclysm",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 50,
+      "u": "eldritch_cataclysm_monstersofdrakkenheim"
+    },
+    {
+      "n": "Eldritch Crawler",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 310,
+      "u": "eldritch_crawler_monstersofdrakkenheim"
+    },
+    {
+      "n": "Eldritch Dreg",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 97,
+      "u": "eldritch_dreg_monstersofdrakkenheim"
+    },
+    {
+      "n": "Eldritch Trickster",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 350,
+      "u": "eldritch_trickster_monstersofdrakkenheim"
+    },
+    {
+      "n": "Eldritch Troll",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 277,
+      "u": "eldritch_troll_monstersofdrakkenheim"
+    },
+    {
+      "n": "Entropic Flame",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 47,
+      "u": "entropic_flame_monstersofdrakkenheim"
+    },
+    {
+      "n": "Entropic Watcher",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 302,
+      "u": "entropic_watcher_monstersofdrakkenheim"
+    },
+    {
+      "n": "Executioner",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 162,
+      "u": "executioner_monstersofdrakkenheim"
+    },
+    {
+      "n": "Exorcist",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 184,
+      "u": "exorcist_monstersofdrakkenheim"
+    },
+    {
+      "n": "Faerie Host",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 216,
+      "u": "faerie_host_monstersofdrakkenheim"
+    },
+    {
+      "n": "Far Dweller",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 299,
+      "u": "far_dweller_monstersofdrakkenheim"
+    },
+    {
+      "n": "Far Dweller Abductor",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 300,
+      "u": "far_dweller_abductor_monstersofdrakkenheim"
+    },
+    {
+      "n": "Far Dweller Mastermind",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 301,
+      "u": "far_dweller_mastermind_monstersofdrakkenheim"
+    },
+    {
+      "n": "Fiendish Host",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 215,
+      "u": "fiendish_host_monstersofdrakkenheim"
+    },
+    {
+      "n": "Flamekeeper",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 356,
+      "u": "flamekeeper_monstersofdrakkenheim"
+    },
+    {
+      "n": "Fractal Lepidoptera",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 304,
+      "u": "fractal_lepidoptera_monstersofdrakkenheim"
+    },
+    {
+      "n": "Frenzied Dreg",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 98,
+      "u": "frenzied_dreg_monstersofdrakkenheim"
+    },
+    {
+      "n": "Fungal Trolling",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 282,
+      "u": "fungal_trolling_monstersofdrakkenheim"
+    },
+    {
+      "n": "Garmyr Berserker",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 147,
+      "u": "garmyr_berserker_monstersofdrakkenheim"
+    },
+    {
+      "n": "Garmyr Bloodhound",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 146,
+      "u": "garmyr_bloodhound_monstersofdrakkenheim"
+    },
+    {
+      "n": "Garmyr Thaumaturge",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 148,
+      "u": "garmyr_thaumaturge_monstersofdrakkenheim"
+    },
+    {
+      "n": "Garmyr War Dog",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 149,
+      "u": "garmyr_war_dog_monstersofdrakkenheim"
+    },
+    {
+      "n": "Garmyr Warrior",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 151,
+      "u": "garmyr_warrior_monstersofdrakkenheim"
+    },
+    {
+      "n": "Ghoul Lord",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 246,
+      "u": "ghoul_lord_monstersofdrakkenheim"
+    },
+    {
+      "n": "Ghoul Priest",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 245,
+      "u": "ghoul_priest_monstersofdrakkenheim"
+    },
+    {
+      "n": "Giant Ratling",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 129,
+      "u": "giant_ratling_monstersofdrakkenheim"
+    },
+    {
+      "n": "Graffiti",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 52,
+      "u": "graffiti_monstersofdrakkenheim"
+    },
+    {
+      "n": "Grasping Shadow",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 163,
+      "u": "grasping_shadow_monstersofdrakkenheim"
+    },
+    {
+      "n": "Gravekeeper",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 54,
+      "u": "gravekeeper_monstersofdrakkenheim"
+    },
+    {
+      "n": "Grim Custodian",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 247,
+      "u": "grim_custodian_monstersofdrakkenheim"
+    },
+    {
+      "n": "Grotesque Gargantuan",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 107,
+      "u": "grotesque_gargantuan_monstersofdrakkenheim"
+    },
+    {
+      "n": "Gutbuster Hulk",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 108,
+      "u": "gutbuster_hulk_monstersofdrakkenheim"
+    },
+    {
+      "n": "Gutwretch Dreg",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 99,
+      "u": "gutwretch_dreg_monstersofdrakkenheim"
+    },
+    {
+      "n": "Haze Hulk",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 104,
+      "u": "haze_hulk_monstersofdrakkenheim"
+    },
+    {
+      "n": "Haze Husk",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 56,
+      "u": "haze_husk_monstersofdrakkenheim"
+    },
+    {
+      "n": "Haze Regent Lenore von Kessel",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 113,
+      "u": "haze_regent_lenore_von_kessel_monstersofdrakkenheim"
+    },
+    {
+      "n": "Haze Wight",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 57,
+      "u": "haze_wight_monstersofdrakkenheim"
+    },
+    {
+      "n": "Hazeblood Vampire",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 249,
+      "u": "hazeblood_vampire_monstersofdrakkenheim"
+    },
+    {
+      "n": "Hazewind Harpy Crone",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 166,
+      "u": "hazewind_harpy_crone_monstersofdrakkenheim"
+    },
+    {
+      "n": "Hazewind Harpy Hunter",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 167,
+      "u": "hazewind_harpy_hunter_monstersofdrakkenheim"
+    },
+    {
+      "n": "Hazewind Harpy Valkyrie",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 168,
+      "u": "hazewind_harpy_valkyrie_monstersofdrakkenheim"
+    },
+    {
+      "n": "Hazewing Moth Adult",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 60,
+      "u": "hazewing_moth_adult_monstersofdrakkenheim"
+    },
+    {
+      "n": "Hazewing Moth Caterpillar",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 58,
+      "u": "hazewing_moth_caterpillar_monstersofdrakkenheim"
+    },
+    {
+      "n": "Hazewing Moth Chrysalis",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 59,
+      "u": "hazewing_moth_chrysalis_monstersofdrakkenheim"
+    },
+    {
+      "n": "He Who Laughs Last",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 326,
+      "u": "he_who_laughs_last_monstersofdrakkenheim"
+    },
+    {
+      "n": "Helpful Hand",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 192,
+      "u": "helpful_hand_monstersofdrakkenheim"
+    },
+    {
+      "n": "High Flamekeeper Ophelia Reed",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 357,
+      "u": "high_flamekeeper_ophelia_reed_monstersofdrakkenheim"
+    },
+    {
+      "n": "Hooded Lantern Apothecary",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 362,
+      "u": "hooded_lantern_apothecary_monstersofdrakkenheim"
+    },
+    {
+      "n": "Hooded Lantern Scout",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 360,
+      "u": "hooded_lantern_scout_monstersofdrakkenheim"
+    },
+    {
+      "n": "Hooded Lantern Trapper",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 361,
+      "u": "hooded_lantern_trapper_monstersofdrakkenheim"
+    },
+    {
+      "n": "Hooded Lantern Veteran",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 362,
+      "u": "hooded_lantern_veteran_monstersofdrakkenheim"
+    },
+    {
+      "n": "Humongous Fungus Troll",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 281,
+      "u": "humongous_fungus_troll_monstersofdrakkenheim"
+    },
+    {
+      "n": "Hunter Hulk",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 109,
+      "u": "hunter_hulk_monstersofdrakkenheim"
+    },
+    {
+      "n": "Hypnotic Eldritch Blossom",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 61,
+      "u": "hypnotic_eldritch_blossom_monstersofdrakkenheim"
+    },
+    {
+      "n": "Injector",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 200,
+      "u": "injector_monstersofdrakkenheim"
+    },
+    {
+      "n": "Innocent Harvester",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 201,
+      "u": "innocent_harvester_monstersofdrakkenheim"
+    },
+    {
+      "n": "Interloper",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 307,
+      "u": "interloper_monstersofdrakkenheim"
+    },
+    {
+      "n": "Juggernaut Hulk",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 110,
+      "u": "juggernaut_hulk_monstersofdrakkenheim"
+    },
+    {
+      "n": "Kingkiller Hydra",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 203,
+      "u": "kingkiller_hydra_monstersofdrakkenheim"
+    },
+    {
+      "n": "Knight-Captain Theodore Marshal",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 358,
+      "u": "knight-captain_theodore_marshal_monstersofdrakkenheim"
+    },
+    {
+      "n": "Kronen",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 62,
+      "u": "kronen_monstersofdrakkenheim"
+    },
+    {
+      "n": "Lambent Dreg",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 100,
+      "u": "lambent_dreg_monstersofdrakkenheim"
+    },
+    {
+      "n": "Last Memory",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 63,
+      "u": "last_memory_monstersofdrakkenheim"
+    },
+    {
+      "n": "Lenore von Kessel",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 112,
+      "u": "lenore_von_kessel_monstersofdrakkenheim"
+    },
+    {
+      "n": "Lieutenant Petra Lang",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 364,
+      "u": "lieutenant_petra_lang_monstersofdrakkenheim"
+    },
+    {
+      "n": "Liminal Herald",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 308,
+      "u": "liminal_herald_monstersofdrakkenheim"
+    },
+    {
+      "n": "Living Biohazard",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 206,
+      "u": "living_biohazard_monstersofdrakkenheim"
+    },
+    {
+      "n": "Living City",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 64,
+      "u": "living_city_monstersofdrakkenheim"
+    },
+    {
+      "n": "Living Deep Haze",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 48,
+      "u": "living_deep_haze_monstersofdrakkenheim"
+    },
+    {
+      "n": "Loathsome Gag Fly",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 66,
+      "u": "loathsome_gag_fly_monstersofdrakkenheim"
+    },
+    {
+      "n": "Lob Frog",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 67,
+      "u": "lob_frog_monstersofdrakkenheim"
+    },
+    {
+      "n": "Lord Commander Elias Drexel",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 365,
+      "u": "lord_commander_elias_drexel_monstersofdrakkenheim"
+    },
+    {
+      "n": "Lord of the Feast",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 152,
+      "u": "lord_of_the_feast_monstersofdrakkenheim"
+    },
+    {
+      "n": "Lucretia Mathias",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 348,
+      "u": "lucretia_mathias_monstersofdrakkenheim"
+    },
+    {
+      "n": "Lurker on the Threshold",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 309,
+      "u": "lurker_on_the_threshold_monstersofdrakkenheim"
+    },
+    {
+      "n": "Lurking Dreg",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 101,
+      "u": "lurking_dreg_monstersofdrakkenheim"
+    },
+    {
+      "n": "Magma Troll",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 275,
+      "u": "magma_troll_monstersofdrakkenheim"
+    },
+    {
+      "n": "Master Mage",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 338,
+      "u": "master_mage_monstersofdrakkenheim"
+    },
+    {
+      "n": "Maw Vermin",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 133,
+      "u": "maw_vermin_monstersofdrakkenheim"
+    },
+    {
+      "n": "Minazorond",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 165,
+      "u": "minazorond_monstersofdrakkenheim"
+    },
+    {
+      "n": "Mind Leech",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 205,
+      "u": "mind_leech_monstersofdrakkenheim"
+    },
+    {
+      "n": "Missionary",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 344,
+      "u": "missionary_monstersofdrakkenheim"
+    },
+    {
+      "n": "Mutagenist",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 185,
+      "u": "mutagenist_monstersofdrakkenheim"
+    },
+    {
+      "n": "Nathaniel Flint, Pilgrimage Leader",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 347,
+      "u": "nathaniel_flint_pilgrimage_leader_monstersofdrakkenheim"
+    },
+    {
+      "n": "Night Blade",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 251,
+      "u": "night_blade_monstersofdrakkenheim"
+    },
+    {
+      "n": "Oak Troll",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 283,
+      "u": "oak_troll_monstersofdrakkenheim"
+    },
+    {
+      "n": "Octarine Tree",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 68,
+      "u": "octarine_tree_monstersofdrakkenheim"
+    },
+    {
+      "n": "Oracle of the Rat God",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 134,
+      "u": "oracle_of_the_rat_god_monstersofdrakkenheim"
+    },
+    {
+      "n": "Pale Man",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 114,
+      "u": "pale_man_monstersofdrakkenheim"
+    },
+    {
+      "n": "Pathogenist",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 187,
+      "u": "pathogenist_monstersofdrakkenheim"
+    },
+    {
+      "n": "Phage",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 311,
+      "u": "phage_monstersofdrakkenheim"
+    },
+    {
+      "n": "Pilgrim",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 343,
+      "u": "pilgrim_monstersofdrakkenheim"
+    },
+    {
+      "n": "Plague Carrier",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 207,
+      "u": "plague_carrier_monstersofdrakkenheim"
+    },
+    {
+      "n": "Protean Abomination",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 111,
+      "u": "protean_abomination_monstersofdrakkenheim"
+    },
+    {
+      "n": "Psychophant",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 313,
+      "u": "psychophant_monstersofdrakkenheim"
+    },
+    {
+      "n": "Pyknic Maunder",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 71,
+      "u": "pyknic_maunder_monstersofdrakkenheim"
+    },
+    {
+      "n": "Queen of Thieves",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 352,
+      "u": "queen_of_thieves_monstersofdrakkenheim"
+    },
+    {
+      "n": "Rat Crown-Prince",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 137,
+      "u": "rat_crown-prince_monstersofdrakkenheim"
+    },
+    {
+      "n": "Rat God",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 332,
+      "u": "rat_god_monstersofdrakkenheim"
+    },
+    {
+      "n": "Rat King",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 135,
+      "u": "rat_king_monstersofdrakkenheim"
+    },
+    {
+      "n": "Rat Prince",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 136,
+      "u": "rat_prince_monstersofdrakkenheim"
+    },
+    {
+      "n": "Ratling Alchemist",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 130,
+      "u": "ratling_alchemist_monstersofdrakkenheim"
+    },
+    {
+      "n": "Ratling Burrow Warden",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 125,
+      "u": "ratling_burrow_warden_monstersofdrakkenheim"
+    },
+    {
+      "n": "Ratling Guttersnipe",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 126,
+      "u": "ratling_guttersnipe_monstersofdrakkenheim"
+    },
+    {
+      "n": "Ratling Pathogenist",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 132,
+      "u": "ratling_pathogenist_monstersofdrakkenheim"
+    },
+    {
+      "n": "Ratling Warrior",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 124,
+      "u": "ratling_warrior_monstersofdrakkenheim"
+    },
+    {
+      "n": "Ravenous Flora",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 212,
+      "u": "ravenous_flora_monstersofdrakkenheim"
+    },
+    {
+      "n": "Ravenous Ghoul",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 245,
+      "u": "ravenous_ghoul_monstersofdrakkenheim"
+    },
+    {
+      "n": "Reality Cyst",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 72,
+      "u": "reality_cyst_monstersofdrakkenheim"
+    },
+    {
+      "n": "Reautomata",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 209,
+      "u": "reautomata_monstersofdrakkenheim"
+    },
+    {
+      "n": "Reautomata Wrecker",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 211,
+      "u": "reautomata_wrecker_monstersofdrakkenheim"
+    },
+    {
+      "n": "Reborn Vladimir von Drakken",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 263,
+      "u": "reborn_vladimir_von_drakken_monstersofdrakkenheim"
+    },
+    {
+      "n": "Ripper",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 213,
+      "u": "ripper_monstersofdrakkenheim"
+    },
+    {
+      "n": "River, Amethyst Academy Liaison",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 340,
+      "u": "river_amethyst_academy_liaison_monstersofdrakkenheim"
+    },
+    {
+      "n": "Royal Assassin",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 350,
+      "u": "royal_assassin_monstersofdrakkenheim"
+    },
+    {
+      "n": "Sanctified Knight",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 346,
+      "u": "sanctified_knight_monstersofdrakkenheim"
+    },
+    {
+      "n": "Sanctified Monk",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 345,
+      "u": "sanctified_monk_monstersofdrakkenheim"
+    },
+    {
+      "n": "Sanctified Soul",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 346,
+      "u": "sanctified_soul_monstersofdrakkenheim"
+    },
+    {
+      "n": "Sanguine Witch",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 253,
+      "u": "sanguine_witch_monstersofdrakkenheim"
+    },
+    {
+      "n": "Scrap Reautomata",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 210,
+      "u": "scrap_reautomata_monstersofdrakkenheim"
+    },
+    {
+      "n": "Sentient Planetoid",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 323,
+      "u": "sentient_planetoid_monstersofdrakkenheim"
+    },
+    {
+      "n": "Sewer Thing",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 74,
+      "u": "sewer_thing_monstersofdrakkenheim"
+    },
+    {
+      "n": "Shardmaul Manticore",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 75,
+      "u": "shardmaul_manticore_monstersofdrakkenheim"
+    },
+    {
+      "n": "Silver Order Cavalier",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 356,
+      "u": "silver_order_cavalier_monstersofdrakkenheim"
+    },
+    {
+      "n": "Silver Order Paladin",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 355,
+      "u": "silver_order_paladin_monstersofdrakkenheim"
+    },
+    {
+      "n": "Silver Order Recruit",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 354,
+      "u": "silver_order_recruit_monstersofdrakkenheim"
+    },
+    {
+      "n": "Silver Order Squire",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 354,
+      "u": "silver_order_squire_monstersofdrakkenheim"
+    },
+    {
+      "n": "Skeleton Archer",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 255,
+      "u": "skeleton_archer_monstersofdrakkenheim"
+    },
+    {
+      "n": "Skeleton Mage",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 255,
+      "u": "skeleton_mage_monstersofdrakkenheim"
+    },
+    {
+      "n": "Skeleton Soldier",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 254,
+      "u": "skeleton_soldier_monstersofdrakkenheim"
+    },
+    {
+      "n": "Skin Crawler",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 76,
+      "u": "skin_crawler_monstersofdrakkenheim"
+    },
+    {
+      "n": "Skinwing",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 214,
+      "u": "skinwing_monstersofdrakkenheim"
+    },
+    {
+      "n": "Skretch",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 77,
+      "u": "skretch_monstersofdrakkenheim"
+    },
+    {
+      "n": "Speaking Skull",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 193,
+      "u": "speaking_skull_monstersofdrakkenheim"
+    },
+    {
+      "n": "Spell Leech",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 205,
+      "u": "spell_leech_monstersofdrakkenheim"
+    },
+    {
+      "n": "Spined Dreg",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 102,
+      "u": "spined_dreg_monstersofdrakkenheim"
+    },
+    {
+      "n": "Star Warden",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 320,
+      "u": "star_warden_monstersofdrakkenheim"
+    },
+    {
+      "n": "Stitcher",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 219,
+      "u": "stitcher_monstersofdrakkenheim"
+    },
+    {
+      "n": "Storm Troll",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 273,
+      "u": "storm_troll_monstersofdrakkenheim"
+    },
+    {
+      "n": "Striga",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 257,
+      "u": "striga_monstersofdrakkenheim"
+    },
+    {
+      "n": "Swarm of Contaminated Insects",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 33,
+      "u": "swarm_of_contaminated_insects_monstersofdrakkenheim"
+    },
+    {
+      "n": "Swarm of Ratlings",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 131,
+      "u": "swarm_of_ratlings_monstersofdrakkenheim"
+    },
+    {
+      "n": "Tanker",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 220,
+      "u": "tanker_monstersofdrakkenheim"
+    },
+    {
+      "n": "Tentacled Dreg",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 103,
+      "u": "tentacled_dreg_monstersofdrakkenheim"
+    },
+    {
+      "n": "The Algorithm",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 334,
+      "u": "the_algorithm_monstersofdrakkenheim"
+    },
+    {
+      "n": "The Duchess",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 158,
+      "u": "the_duchess_monstersofdrakkenheim"
+    },
+    {
+      "n": "The Whispered Promise",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 330,
+      "u": "the_whispered_promise_monstersofdrakkenheim"
+    },
+    {
+      "n": "The World Ender",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 83,
+      "u": "the_world_ender_monstersofdrakkenheim"
+    },
+    {
+      "n": "Thing with the Writhing Tail",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 328,
+      "u": "thing_with_the_writhing_tail_monstersofdrakkenheim"
+    },
+    {
+      "n": "Think Tank",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 190,
+      "u": "think_tank_monstersofdrakkenheim"
+    },
+    {
+      "n": "Tower Dragon",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 161,
+      "u": "tower_dragon_monstersofdrakkenheim"
+    },
+    {
+      "n": "Troll Hag",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 279,
+      "u": "troll_hag_monstersofdrakkenheim"
+    },
+    {
+      "n": "Troll Hag (Coven Variant)",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 279,
+      "u": "troll_hag_(coven_variant)_monstersofdrakkenheim"
+    },
+    {
+      "n": "Uncontained Growth",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 221,
+      "u": "uncontained_growth_monstersofdrakkenheim"
+    },
+    {
+      "n": "Undulating Polyp",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 79,
+      "u": "undulating_polyp_monstersofdrakkenheim"
+    },
+    {
+      "n": "Void Pirate Captain",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 319,
+      "u": "void_pirate_captain_monstersofdrakkenheim"
+    },
+    {
+      "n": "Void Pirate Herald",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 318,
+      "u": "void_pirate_herald_monstersofdrakkenheim"
+    },
+    {
+      "n": "Void Pirate Quartermaster",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 317,
+      "u": "void_pirate_quartermaster_monstersofdrakkenheim"
+    },
+    {
+      "n": "Void Pirate Squib",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 317,
+      "u": "void_pirate_squib_monstersofdrakkenheim"
+    },
+    {
+      "n": "Walking Delerium Geode",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 49,
+      "u": "walking_delerium_geode_monstersofdrakkenheim"
+    },
+    {
+      "n": "Wall Gargoyle",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 160,
+      "u": "wall_gargoyle_monstersofdrakkenheim"
+    },
+    {
+      "n": "Warlock of the Rat God",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 127,
+      "u": "warlock_of_the_rat_god_monstersofdrakkenheim"
+    },
+    {
+      "n": "Warp Marauder",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 314,
+      "u": "warp_marauder_monstersofdrakkenheim"
+    },
+    {
+      "n": "Warp Witch",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 81,
+      "u": "warp_witch_monstersofdrakkenheim"
+    },
+    {
+      "n": "Winter Troll",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 274,
+      "u": "winter_troll_monstersofdrakkenheim"
+    },
+    {
+      "n": "Wretched Patient",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 222,
+      "u": "wretched_patient_monstersofdrakkenheim"
+    },
+    {
+      "n": "Young Delerium Dragon",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 295,
+      "u": "young_delerium_dragon_monstersofdrakkenheim"
+    },
+    {
+      "n": "Zealot",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 343,
+      "u": "zealot_monstersofdrakkenheim"
+    },
+    {
+      "n": "Zealot of Morrigan",
+      "s": "MonstersOfDrakkenheim",
+      "c": 1,
+      "p": 258,
+      "u": "zealot_of_morrigan_monstersofdrakkenheim"
+    },
+    {
       "n": "Bödvar Örskýrsson",
       "s": "GrimHollowWB",
       "c": 1,
@@ -38188,6 +39770,349 @@
       "u": "the_shield_of_sacred_flame_dungeonsdrakkenheim"
     },
     {
+      "n": "Amulet of Incineration",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 382,
+      "u": "amulet_of_incineration_monstersofdrakkenheim"
+    },
+    {
+      "n": "Amulet of Primal Wisdom",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 382,
+      "u": "amulet_of_primal_wisdom_monstersofdrakkenheim"
+    },
+    {
+      "n": "Aqua Delerium",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 382,
+      "u": "aqua_delerium_monstersofdrakkenheim"
+    },
+    {
+      "n": "Aqua Expurgo",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 382,
+      "u": "aqua_expurgo_monstersofdrakkenheim"
+    },
+    {
+      "n": "Bracers of Arc Lightning",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 383,
+      "u": "bracers_of_arc_lightning_monstersofdrakkenheim"
+    },
+    {
+      "n": "Charged Gauntlets",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 383,
+      "u": "charged_gauntlets_monstersofdrakkenheim"
+    },
+    {
+      "n": "Charm of Swarms",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 384,
+      "u": "charm_of_swarms_monstersofdrakkenheim"
+    },
+    {
+      "n": "Chip",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 370,
+      "u": "chip_monstersofdrakkenheim"
+    },
+    {
+      "n": "Circlet of Valor",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 384,
+      "u": "circlet_of_valor_monstersofdrakkenheim"
+    },
+    {
+      "n": "Cold Snap Circlet",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 384,
+      "u": "cold_snap_circlet_monstersofdrakkenheim"
+    },
+    {
+      "n": "Crest of the Sacred Flame",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 384,
+      "u": "crest_of_the_sacred_flame_monstersofdrakkenheim"
+    },
+    {
+      "n": "Crystal",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 370,
+      "u": "crystal_monstersofdrakkenheim"
+    },
+    {
+      "n": "Electric Charge Ring",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 385,
+      "u": "electric_charge_ring_monstersofdrakkenheim"
+    },
+    {
+      "n": "Everhot Stew Pot",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 385,
+      "u": "everhot_stew_pot_monstersofdrakkenheim"
+    },
+    {
+      "n": "Familiar Figurine",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 385,
+      "u": "familiar_figurine_monstersofdrakkenheim"
+    },
+    {
+      "n": "Fractal Key",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 305,
+      "u": "fractal_key_monstersofdrakkenheim"
+    },
+    {
+      "n": "Fragment",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 370,
+      "u": "fragment_monstersofdrakkenheim"
+    },
+    {
+      "n": "Geode",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 370,
+      "u": "geode_monstersofdrakkenheim"
+    },
+    {
+      "n": "Ghost Sight Bow",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 386,
+      "u": "ghost_sight_bow_monstersofdrakkenheim"
+    },
+    {
+      "n": "Giant Femur Club",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 387,
+      "u": "giant_femur_club_monstersofdrakkenheim"
+    },
+    {
+      "n": "Gloves of Ratling Agility",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 387,
+      "u": "gloves_of_ratling_agility_monstersofdrakkenheim"
+    },
+    {
+      "n": "Greater Rejuvenation Potion",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 387,
+      "u": "greater_rejuvenation_potion_monstersofdrakkenheim"
+    },
+    {
+      "n": "Hazewind Cape",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 388,
+      "u": "hazewind_cape_monstersofdrakkenheim"
+    },
+    {
+      "n": "Helm of Burning Rage",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 388,
+      "u": "helm_of_burning_rage_monstersofdrakkenheim"
+    },
+    {
+      "n": "Mantle of Otherworldly Charisma",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 389,
+      "u": "mantle_of_otherworldly_charisma_monstersofdrakkenheim"
+    },
+    {
+      "n": "Manual of Occult Anatomy +1",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 389,
+      "u": "manual_of_occult_anatomy_+1_monstersofdrakkenheim"
+    },
+    {
+      "n": "Manual of Occult Anatomy +2",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 389,
+      "u": "manual_of_occult_anatomy_+2_monstersofdrakkenheim"
+    },
+    {
+      "n": "Manual of Occult Anatomy +3",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 389,
+      "u": "manual_of_occult_anatomy_+3_monstersofdrakkenheim"
+    },
+    {
+      "n": "Mask of Monstrous Forms",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 389,
+      "u": "mask_of_monstrous_forms_monstersofdrakkenheim"
+    },
+    {
+      "n": "Massive Cluster",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 370,
+      "u": "massive_cluster_monstersofdrakkenheim"
+    },
+    {
+      "n": "Pelt of the Pack Lord",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 391,
+      "u": "pelt_of_the_pack_lord_monstersofdrakkenheim"
+    },
+    {
+      "n": "Pendant of Prismatic Protection",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 391,
+      "u": "pendant_of_prismatic_protection_monstersofdrakkenheim"
+    },
+    {
+      "n": "Potion of Controlled Mutation",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 391,
+      "u": "potion_of_controlled_mutation_monstersofdrakkenheim"
+    },
+    {
+      "n": "Rat Tooth Dagger",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 391,
+      "u": "rat_tooth_dagger_monstersofdrakkenheim"
+    },
+    {
+      "n": "Reflector Shield",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 391,
+      "u": "reflector_shield_monstersofdrakkenheim"
+    },
+    {
+      "n": "Rejuvenation Potion",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 391,
+      "u": "rejuvenation_potion_monstersofdrakkenheim"
+    },
+    {
+      "n": "Retracer Boots",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 392,
+      "u": "retracer_boots_monstersofdrakkenheim"
+    },
+    {
+      "n": "Scroll of Spell Power",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 392,
+      "u": "scroll_of_spell_power_monstersofdrakkenheim"
+    },
+    {
+      "n": "Scythed Arm Blades",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 392,
+      "u": "scythed_arm_blades_monstersofdrakkenheim"
+    },
+    {
+      "n": "Shard",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 370,
+      "u": "shard_monstersofdrakkenheim"
+    },
+    {
+      "n": "Swashbuckler's Boots",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 392,
+      "u": "swashbuckler's_boots_monstersofdrakkenheim"
+    },
+    {
+      "n": "Talon Gloves",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 393,
+      "u": "talon_gloves_monstersofdrakkenheim"
+    },
+    {
+      "n": "Tentacle Whip",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 393,
+      "u": "tentacle_whip_monstersofdrakkenheim"
+    },
+    {
+      "n": "Time Dilation Medallion",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 394,
+      "u": "time_dilation_medallion_monstersofdrakkenheim"
+    },
+    {
+      "n": "Trollblood Potion",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 394,
+      "u": "trollblood_potion_monstersofdrakkenheim"
+    },
+    {
+      "n": "Vampire Blood Potion",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 394,
+      "u": "vampire_blood_potion_monstersofdrakkenheim"
+    },
+    {
+      "n": "Wand of Jinxes",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 394,
+      "u": "wand_of_jinxes_monstersofdrakkenheim"
+    },
+    {
+      "n": "Wand of the Precocious Apprentice",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 395,
+      "u": "wand_of_the_precocious_apprentice_monstersofdrakkenheim"
+    },
+    {
+      "n": "Whirling Bonesaw",
+      "s": "MonstersOfDrakkenheim",
+      "c": 5,
+      "p": 395,
+      "u": "whirling_bonesaw_monstersofdrakkenheim"
+    },
+    {
       "n": "Porridge of Healing",
       "s": "GrimHollowWB",
       "c": 5,
@@ -46842,6 +48767,7 @@
       "SaF": "data/bestiary/bestiary-SaF.json",
       "WhereEvilLives": "data/bestiary/bestiary-WhereEvilLives.json",
       "DungeonsDrakkenheim": "data/bestiary/bestiary-DungeonsDrakkenheim.json",
+      "MonstersOfDrakkenheim": "data/bestiary/bestiary-MonstersOfDrakkenheim.json",
       "GrimHollowWB": "data/bestiary/bestiary-GrimHollowWB.json",
       "GrimHollowCG24": "data/bestiary/bestiary-GrimHollowCG24.json",
       "GrimHollowLairsEtharis": "data/bestiary/bestiary-GrimHollowLairsEtharis.json",
@@ -46898,6 +48824,7 @@
       "SaF": "data/items/items-SaF.json",
       "WhereEvilLives": "data/items/items-WhereEvilLives.json",
       "DungeonsDrakkenheim": "data/items/items-DungeonsDrakkenheim.json",
+      "MonstersOfDrakkenheim": "data/items/items-MonstersOfDrakkenheim.json",
       "GrimHollowWB": "data/items/items-GrimHollowWB.json",
       "GrimHollowCG24": "data/items/items-GrimHollowCG24.json",
       "GrimHollowLairsEtharis": "data/items/items-GrimHollowLairsEtharis.json",
